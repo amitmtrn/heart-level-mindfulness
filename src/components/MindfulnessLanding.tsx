@@ -52,7 +52,7 @@ const MindfulnessLanding = () => {
             <Card className="shadow-soft hover:shadow-warm transition-all duration-300 bg-card animate-slide-up border-border overflow-hidden">
               <div className="relative h-48">
                 <img 
-                  src="https://generate.plaiceholder.com?token=pk_live_1753343606834_pz9gtvs8ekk&prompt=woman in peaceful meditation pose, calm serene expression, warm lighting, mindfulness therapy session" 
+                  src="https://generate.plaiceholder.com?token=pk_live_1753343606834_pz9gtvs8ekk&prompt=calm therapist and client in peaceful consultation room, soft natural lighting, comfortable cozy setting, mindfulness counseling session" 
                   alt="מפגש מיינדפולנס אישי"
                   className="w-full h-full object-cover"
                 />
