@@ -11,7 +11,14 @@ const MindfulnessLanding = () => {
     <div className="min-h-screen bg-background text-right" dir="rtl">
       {/* Hero Section */}
       <section className="relative min-h-screen flex items-center justify-center bg-gradient-nature px-4">
-        <div className="text-center max-w-4xl mx-auto animate-fade-in">
+        <div className="absolute inset-0 opacity-30">
+          <img 
+            src="https://generate.plaiceholder.com?token=pk_live_1753343606834_pz9gtvs8ekk&prompt=peaceful woman meditating in nature, serene forest background, soft natural lighting, mindfulness meditation" 
+            alt="אישה במדיטציה בטבע"
+            className="w-full h-full object-cover"
+          />
+        </div>
+        <div className="relative z-10 text-center max-w-4xl mx-auto animate-fade-in">
           <div className="flex justify-center mb-6">
             <TreePine className="h-16 w-16 text-primary" />
           </div>
@@ -42,9 +49,16 @@ const MindfulnessLanding = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {/* Individual Sessions */}
-            <Card className="shadow-soft hover:shadow-warm transition-all duration-300 bg-card animate-slide-up border-border">
+            <Card className="shadow-soft hover:shadow-warm transition-all duration-300 bg-card animate-slide-up border-border overflow-hidden">
+              <div className="relative h-48">
+                <img 
+                  src="https://generate.plaiceholder.com?token=pk_live_1753343606834_pz9gtvs8ekk&prompt=woman in peaceful meditation pose, calm serene expression, warm lighting, mindfulness therapy session" 
+                  alt="מפגש מיינדפולנס אישי"
+                  className="w-full h-full object-cover"
+                />
+              </div>
               <CardContent className="p-8 text-center">
-                <div className="bg-sage-light rounded-full p-4 w-20 h-20 mx-auto mb-6 flex items-center justify-center">
+                <div className="bg-sage-light rounded-full p-4 w-20 h-20 mx-auto mb-6 flex items-center justify-center -mt-16 relative z-10">
                   <Heart className="h-8 w-8 text-primary" />
                 </div>
                 <h3 className="text-2xl font-bold text-primary mb-4">🧘‍♀️ מפגשים אישיים בליווי מיינדפולנס</h3>
@@ -58,9 +72,16 @@ const MindfulnessLanding = () => {
             </Card>
 
             {/* Group Workshops */}
-            <Card className="shadow-soft hover:shadow-warm transition-all duration-300 bg-card animate-slide-up border-border">
+            <Card className="shadow-soft hover:shadow-warm transition-all duration-300 bg-card animate-slide-up border-border overflow-hidden">
+              <div className="relative h-48">
+                <img 
+                  src="https://generate.plaiceholder.com?token=pk_live_1753343606834_pz9gtvs8ekk&prompt=group of people sitting in circle meditation, peaceful team workshop, mindfulness group session, warm atmosphere" 
+                  alt="סדנת מיינדפולנס קבוצתית"
+                  className="w-full h-full object-cover"
+                />
+              </div>
               <CardContent className="p-8 text-center">
-                <div className="bg-earth-light rounded-full p-4 w-20 h-20 mx-auto mb-6 flex items-center justify-center">
+                <div className="bg-earth-light rounded-full p-4 w-20 h-20 mx-auto mb-6 flex items-center justify-center -mt-16 relative z-10">
                   <Users className="h-8 w-8 text-primary" />
                 </div>
                 <h3 className="text-2xl font-bold text-primary mb-4">👥 סדנאות פרטיות לקבוצות</h3>
@@ -71,9 +92,16 @@ const MindfulnessLanding = () => {
             </Card>
 
             {/* Age-Adapted Workshops */}
-            <Card className="shadow-soft hover:shadow-warm transition-all duration-300 bg-card animate-slide-up border-border md:col-span-2 lg:col-span-1">
+            <Card className="shadow-soft hover:shadow-warm transition-all duration-300 bg-card animate-slide-up border-border md:col-span-2 lg:col-span-1 overflow-hidden">
+              <div className="relative h-48">
+                <img 
+                  src="https://generate.plaiceholder.com?token=pk_live_1753343606834_pz9gtvs8ekk&prompt=happy family doing yoga together, children and adults in meditation pose, intergenerational mindfulness workshop" 
+                  alt="סדנת מיינדפולנס משפחתית"
+                  className="w-full h-full object-cover"
+                />
+              </div>
               <CardContent className="p-8 text-center">
-                <div className="bg-warmth rounded-full p-4 w-20 h-20 mx-auto mb-6 flex items-center justify-center">
+                <div className="bg-warmth rounded-full p-4 w-20 h-20 mx-auto mb-6 flex items-center justify-center -mt-16 relative z-10">
                   <TreePine className="h-8 w-8 text-primary" />
                 </div>
                 <h3 className="text-2xl font-bold text-primary mb-4">👨‍👩‍👧‍👦 סדנאות מותאמות לילדים, מתבגרים ומבוגרים</h3>
