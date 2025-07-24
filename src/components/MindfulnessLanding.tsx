@@ -19,9 +19,6 @@ const MindfulnessLanding = () => {
           />
         </div>
         <div className="relative z-10 text-center max-w-4xl mx-auto animate-fade-in">
-          <div className="flex justify-center mb-6">
-            <TreePine className="h-16 w-16 text-primary" />
-          </div>
           <h1 className="text-5xl md:text-6xl font-bold text-white mb-6 leading-tight drop-shadow-lg">
             מיינדפולנס בגובה הלב
           </h1>
@@ -67,7 +64,14 @@ const MindfulnessLanding = () => {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            <Card className="shadow-soft hover:shadow-warm transition-all duration-300 bg-card animate-slide-up border-border">
+            <Card className="shadow-soft hover:shadow-warm transition-all duration-300 bg-card animate-slide-up border-border overflow-hidden">
+              <div className="relative h-48">
+                <img 
+                  src="https://generate.plaiceholder.com?token=pk_live_1753343606834_pz9gtvs8ekk&prompt=calm therapist and client in peaceful consultation room, soft natural lighting, comfortable cozy setting, mindfulness counseling session" 
+                  alt="טיפול אישי"
+                  className="w-full h-full object-cover"
+                />
+              </div>
               <CardContent className="p-8">
                 <h3 className="text-xl font-bold text-primary mb-4">טיפול אישי</h3>
                 <p className="text-muted-foreground leading-relaxed">
@@ -76,7 +80,14 @@ const MindfulnessLanding = () => {
               </CardContent>
             </Card>
 
-            <Card className="shadow-soft hover:shadow-warm transition-all duration-300 bg-card animate-slide-up border-border">
+            <Card className="shadow-soft hover:shadow-warm transition-all duration-300 bg-card animate-slide-up border-border overflow-hidden">
+              <div className="relative h-48">
+                <img 
+                  src="https://generate.plaiceholder.com?token=pk_live_1753343606834_pz9gtvs8ekk&prompt=student studying with laptop, calm focused environment, peaceful learning space, mindfulness for academic success" 
+                  alt="ליווי לסטודנטים"
+                  className="w-full h-full object-cover"
+                />
+              </div>
               <CardContent className="p-8">
                 <h3 className="text-xl font-bold text-primary mb-4">ליווי לסטודנטים</h3>
                 <p className="text-muted-foreground leading-relaxed">
@@ -85,7 +96,14 @@ const MindfulnessLanding = () => {
               </CardContent>
             </Card>
 
-            <Card className="shadow-soft hover:shadow-warm transition-all duration-300 bg-card animate-slide-up border-border">
+            <Card className="shadow-soft hover:shadow-warm transition-all duration-300 bg-card animate-slide-up border-border overflow-hidden">
+              <div className="relative h-48">
+                <img 
+                  src="https://generate.plaiceholder.com?token=pk_live_1753343606834_pz9gtvs8ekk&prompt=group of people sitting in circle meditation, peaceful team workshop, mindfulness group session, warm atmosphere" 
+                  alt="סדנאות מיינדפולנס חווייתיות"
+                  className="w-full h-full object-cover"
+                />
+              </div>
               <CardContent className="p-8">
                 <h3 className="text-xl font-bold text-primary mb-4">סדנאות מיינדפולנס חווייתיות</h3>
                 <p className="text-muted-foreground leading-relaxed">
@@ -94,7 +112,14 @@ const MindfulnessLanding = () => {
               </CardContent>
             </Card>
 
-            <Card className="shadow-soft hover:shadow-warm transition-all duration-300 bg-card animate-slide-up border-border">
+            <Card className="shadow-soft hover:shadow-warm transition-all duration-300 bg-card animate-slide-up border-border overflow-hidden">
+              <div className="relative h-48">
+                <img 
+                  src="https://generate.plaiceholder.com?token=pk_live_1753343606834_pz9gtvs8ekk&prompt=person practicing mindful breathing outdoors, peaceful nature setting, daily mindfulness practice, practical tools" 
+                  alt="כלים פרקטיים ליום יום"
+                  className="w-full h-full object-cover"
+                />
+              </div>
               <CardContent className="p-8">
                 <h3 className="text-xl font-bold text-primary mb-4">כלים פרקטיים ליום יום</h3>
                 <p className="text-muted-foreground leading-relaxed">
@@ -113,8 +138,15 @@ const MindfulnessLanding = () => {
       </section>
 
       {/* Flexible Options */}
-      <section className="py-20 px-4">
-        <div className="max-w-4xl mx-auto text-center animate-slide-up">
+      <section className="py-20 px-4 relative">
+        <div className="absolute inset-0 opacity-20">
+          <img 
+            src="https://generate.plaiceholder.com?token=pk_live_1753343606834_pz9gtvs8ekk&prompt=peaceful forest path with soft natural lighting, zen garden atmosphere, flexibility and adaptation in nature" 
+            alt="גמישות מלאה"
+            className="w-full h-full object-cover"
+          />
+        </div>
+        <div className="relative z-10 max-w-4xl mx-auto text-center animate-slide-up">
           <h3 className="text-3xl font-bold text-primary mb-8">גמישות מלאה לצרכים שלך</h3>
           <p className="text-xl text-sage leading-relaxed">
             ניתן להזמין מפגש חד-פעמי, סדנה מרוכזת או ליווי מתמשך – בהתאם לצורך.
