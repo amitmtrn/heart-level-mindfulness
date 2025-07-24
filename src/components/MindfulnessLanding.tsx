@@ -22,10 +22,10 @@ const MindfulnessLanding = () => {
           <div className="flex justify-center mb-6">
             <TreePine className="h-16 w-16 text-primary" />
           </div>
-          <h1 className="text-5xl md:text-6xl font-bold text-primary mb-6 leading-tight">
+          <h1 className="text-5xl md:text-6xl font-bold text-white mb-6 leading-tight drop-shadow-lg">
             🌿 מיינדפולנס בגובה הלב 🌿
           </h1>
-          <p className="text-xl md:text-2xl text-sage mb-8 leading-relaxed max-w-3xl mx-auto">
+          <p className="text-xl md:text-2xl text-white/90 mb-8 leading-relaxed max-w-3xl mx-auto drop-shadow-md">
             מרחב לנשימה, הקשבה ושינוי – שמתאים בדיוק למי שאת.ה, ולמה שאת.ה מתמודד.ת איתו.
           </p>
           <Button 
