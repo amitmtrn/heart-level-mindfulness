@@ -23,7 +23,7 @@ const MindfulnessLanding = () => {
             מיינדפולנס בגובה הלב
           </h1>
           <p className="text-xl md:text-2xl text-white/90 mb-8 leading-relaxed max-w-3xl mx-auto drop-shadow-md">
-            ליווי אישי, טיפול תודעתי וסדנאות – לנשום. להרגיש. להיות.
+            ליווי אישי וסדנאות למבוגרים – להפחתת סטרס, חיבור פנימי וריפוי רגשי
           </p>
           <Button 
             onClick={scrollToContact}
@@ -41,16 +41,13 @@ const MindfulnessLanding = () => {
         <div className="max-w-4xl mx-auto text-center animate-slide-up">
           <div className="mb-12">
             <p className="text-xl text-sage leading-relaxed mb-8">
-              שמי אפרת אביגד.
+              אני אפרת אביגד – בעלת תואר שני בחינוך מיוחד, מורה עם ניסיון של מעל 20 שנה, מדריכת מיינדפולנס מוסמכת ממכון וינגייט, ומטפלת תודעתית.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-              אני מורה עם ניסיון של יותר מ-20 שנה, מדריכת מיינדפולנס, מטפלת תודעתית ומנחת קבוצות לילדים, נוער ומבוגרים.
-            </p>
-            <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-              אני מלווה אנשים שרוצים רגע לנשום – להפחית סטרס, להבין מה עובר עליהם, להתחבר לעצמם, ולעבור תהליך רגשי עמוק ומדויק.
+              אני מלווה מבוגרים – נשים וגברים, הורים, אנשי טיפול וחינוך, וגם בני נוער וילדים – בתקופות של עומס, חרדה, קושי בשינה, בלבול, תחושת תקיעות או חרדת מבחנים.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              אני משלבת מיינדפולנס עם טיפול תודעתי במפגשים אישיים ובסדנאות – ומביאה איתי ניסיון עשיר גם בעבודה עם מבוגרים, כולל סטודנטים שמתמודדים עם חרדת מבחנים, קשיי ריכוז, דחיינות ומתח גבוה בתקופות עומס.
+              המפגש מתחיל בעצירה – נשימה, הקשבה, וחיבור למה שזקוק לריפוי מבפנים.
             </p>
           </div>
         </div>
@@ -73,9 +70,9 @@ const MindfulnessLanding = () => {
                 />
               </div>
               <CardContent className="p-8">
-                <h3 className="text-xl font-bold text-primary mb-4">טיפול אישי</h3>
+                <h3 className="text-xl font-bold text-primary mb-4">טיפול תודעתי בגובה העיניים</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  בשילוב מיינדפולנס, דמיון מודרך, שיחה וכלים תודעתיים
+                  טיפול אישי ומפגשים מותאמים לצרכים האישיים
                 </p>
               </CardContent>
             </Card>
@@ -83,15 +80,47 @@ const MindfulnessLanding = () => {
             <Card className="shadow-soft hover:shadow-warm transition-all duration-300 bg-card animate-slide-up border-border overflow-hidden">
               <div className="relative h-48">
                 <img 
-                  src="https://generate.plaiceholder.com?token=pk_live_1753343606834_pz9gtvs8ekk&prompt=student studying with laptop, calm focused environment, peaceful learning space, mindfulness for academic success" 
-                  alt="ליווי לסטודנטים"
+                  src="https://generate.plaiceholder.com?token=pk_live_1753343606834_pz9gtvs8ekk&prompt=peaceful breathing exercise, person in meditation pose, calming natural environment, stress relief practice" 
+                  alt="תרגולי נשימה"
                   className="w-full h-full object-cover"
                 />
               </div>
               <CardContent className="p-8">
-                <h3 className="text-xl font-bold text-primary mb-4">ליווי לסטודנטים</h3>
+                <h3 className="text-xl font-bold text-primary mb-4">תרגולי נשימה להפגת מתח והרפיה</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  חיזוק מיקוד פנימי, שקט וביטחון לקראת מבחנים
+                  טכניקות נשימה מוכחות להפחתת סטרס וחרדה
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="shadow-soft hover:shadow-warm transition-all duration-300 bg-card animate-slide-up border-border overflow-hidden">
+              <div className="relative h-48">
+                <img 
+                  src="https://generate.plaiceholder.com?token=pk_live_1753343606834_pz9gtvs8ekk&prompt=personalized meditation session, individual guidance, peaceful indoor setting, mindfulness practice" 
+                  alt="מדיטציות מותאמות אישית"
+                  className="w-full h-full object-cover"
+                />
+              </div>
+              <CardContent className="p-8">
+                <h3 className="text-xl font-bold text-primary mb-4">מדיטציות מותאמות אישית</h3>
+                <p className="text-muted-foreground leading-relaxed">
+                  מדיטציות מיוחדות שנבנות על פי צרכים והעדפות אישיות
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="shadow-soft hover:shadow-warm transition-all duration-300 bg-card animate-slide-up border-border overflow-hidden">
+              <div className="relative h-48">
+                <img 
+                  src="https://generate.plaiceholder.com?token=pk_live_1753343606834_pz9gtvs8ekk&prompt=guided visualization therapy, inner peace, mental clarity, guided imagery session" 
+                  alt="דמיון מודרך"
+                  className="w-full h-full object-cover"
+                />
+              </div>
+              <CardContent className="p-8">
+                <h3 className="text-xl font-bold text-primary mb-4">דמיון מודרך לחיזוק בהירות ושקט פנימי</h3>
+                <p className="text-muted-foreground leading-relaxed">
+                  טכניקות דמיון לחיזוק הביטחון העצמי והבהירות המנטלית
                 </p>
               </CardContent>
             </Card>
@@ -100,14 +129,14 @@ const MindfulnessLanding = () => {
               <div className="relative h-48">
                 <img 
                   src="https://generate.plaiceholder.com?token=pk_live_1753343606834_pz9gtvs8ekk&prompt=group of people sitting in circle meditation, peaceful team workshop, mindfulness group session, warm atmosphere" 
-                  alt="סדנאות מיינדפולנס חווייתיות"
+                  alt="סדנאות מיינדפולנס"
                   className="w-full h-full object-cover"
                 />
               </div>
               <CardContent className="p-8">
-                <h3 className="text-xl font-bold text-primary mb-4">סדנאות מיינדפולנס חווייתיות</h3>
+                <h3 className="text-xl font-bold text-primary mb-4">סדנאות מיינדפולנס חווייתיות בקבוצות קטנות</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  לילדים, מבוגרים והורים, בקבוצות קטנות
+                  למידה וחוויה משותפת בקבוצות אינטימיות ותומכות
                 </p>
               </CardContent>
             </Card>
@@ -115,15 +144,15 @@ const MindfulnessLanding = () => {
             <Card className="shadow-soft hover:shadow-warm transition-all duration-300 bg-card animate-slide-up border-border overflow-hidden">
               <div className="relative h-48">
                 <img 
-                  src="https://generate.plaiceholder.com?token=pk_live_1753343606834_pz9gtvs8ekk&prompt=person practicing mindful breathing outdoors, peaceful nature setting, daily mindfulness practice, practical tools" 
-                  alt="כלים פרקטיים ליום יום"
+                  src="https://generate.plaiceholder.com?token=pk_live_1753343606834_pz9gtvs8ekk&prompt=emotional support during stress, person in therapy session, comfort and care, emotional healing" 
+                  alt="ליווי רגשי"
                   className="w-full h-full object-cover"
                 />
               </div>
               <CardContent className="p-8">
-                <h3 className="text-xl font-bold text-primary mb-4">כלים פרקטיים ליום יום</h3>
+                <h3 className="text-xl font-bold text-primary mb-4">ליווי רגשי בתקופות של לחץ, שינוי או שחיקה</h3>
                 <p className="text-muted-foreground leading-relaxed">
-                  נשימה מודעת, נוכחות, הרפיה, תשומת לב
+                  תמיכה והדרכה בתקופות מאתגרות ובזמנים של מעבר
                 </p>
               </CardContent>
             </Card>
@@ -131,7 +160,8 @@ const MindfulnessLanding = () => {
 
           <div className="text-center mt-12 animate-slide-up">
             <p className="text-lg text-sage font-medium">
-              אין צורך בניסיון קודם. רק רצון לעצור לרגע ולהתחיל לנשום אחרת
+              לא צריך לדעת כלום מראש.<br />
+              רק להסכים לעצור לרגע – ולהרגיש שיש מקום. שיש מרחב. שיש דרך.
             </p>
           </div>
         </div>
