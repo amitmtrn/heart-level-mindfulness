@@ -1,4 +1,7 @@
 import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { MessageCircle } from "lucide-react";
+import { Link } from "react-router-dom";
 import Navigation from "@/components/Navigation";
 
 const Services = () => {
@@ -134,6 +137,15 @@ const Services = () => {
             לא צריך לדעת כלום מראש.<br />
             רק להסכים לעצור לרגע – ולהרגיש שיש מקום. שיש מרחב. שיש דרך.
           </p>
+          
+          <div className="mt-8">
+            <Link to="/contact">
+              <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-4 text-lg">
+                <MessageCircle className="mr-2 h-5 w-5" />
+                צרי קשר לקביעת פגישה
+              </Button>
+            </Link>
+          </div>
         </div>
       </section>
 

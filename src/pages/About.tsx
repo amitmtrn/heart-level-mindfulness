@@ -1,5 +1,7 @@
 import { Card, CardContent } from "@/components/ui/card";
-import { MapPin } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { MapPin, MessageCircle } from "lucide-react";
+import { Link } from "react-router-dom";
 import Navigation from "@/components/Navigation";
 
 const About = () => {
@@ -69,6 +71,15 @@ const About = () => {
               </p>
             </CardContent>
           </Card>
+          
+          <div className="mt-8">
+            <Link to="/contact">
+              <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-4 text-lg">
+                <MessageCircle className="mr-2 h-5 w-5" />
+                צרי קשר
+              </Button>
+            </Link>
+          </div>
         </div>
       </section>
 
