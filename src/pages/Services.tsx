@@ -22,7 +22,7 @@ const Services = () => {
                 <img 
                   src="https://generate.plaiceholder.com?token=pk_live_1753352466072_xhivb30h1he&prompt=calm therapist and client in peaceful consultation room, soft natural lighting, comfortable cozy setting, mindfulness counseling session, no burqa, western clothing"
                   alt="טיפול תודעתי"
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover object-top"
                 />
               </div>
               <CardContent className="p-8">
