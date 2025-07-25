@@ -1,7 +1,7 @@
-import MindfulnessLanding from "@/components/MindfulnessLanding";
+import Home from "./Home";
 
 const Index = () => {
-  return <MindfulnessLanding />;
+  return <Home />;
 };
 
 export default Index;
