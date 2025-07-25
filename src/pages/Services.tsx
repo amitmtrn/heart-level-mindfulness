@@ -20,7 +20,7 @@ const Services = () => {
             <Card className="shadow-soft hover:shadow-warm transition-all duration-300 bg-card animate-slide-up border-border overflow-hidden">
               <div className="relative h-48">
                 <img 
-                  src="https://generate.plaiceholder.com?token=pk_live_1753352466072_xhivb30h1he&prompt=calm therapist and client in peaceful consultation room, soft natural lighting, comfortable cozy setting, mindfulness counseling session"
+                  src="https://generate.plaiceholder.com?token=pk_live_1753352466072_xhivb30h1he&prompt=calm therapist and client in peaceful consultation room, soft natural lighting, comfortable cozy setting, mindfulness counseling session, no burqa, western clothing"
                   alt="טיפול תודעתי"
                   className="w-full h-full object-cover"
                 />
