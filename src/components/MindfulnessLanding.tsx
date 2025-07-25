@@ -13,7 +13,7 @@ const MindfulnessLanding = () => {
       <section className="relative min-h-screen flex items-center justify-center bg-gradient-nature px-4">
         <div className="absolute inset-0 opacity-30">
           <img 
-            src="https://generate.plaiceholder.com?token=pk_live_1753343606834_pz9gtvs8ekk&prompt=woman meditating touch heart, dark background" 
+            src="https://mtsykipljmffwqikddle.supabase.co/storage/v1/object/public/generated-images/7f26c2d7-6bbc-4653-abf1-0a2d1b3f2b49.png" 
             alt="אישה במדיטציה בטבע"
             className="w-full h-full object-cover"
           />
