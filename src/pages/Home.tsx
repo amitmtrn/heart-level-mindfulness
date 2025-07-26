@@ -58,7 +58,7 @@ const Home = () => {
               אני מלווה מבוגרים – נשים וגברים, הורים, אנשי טיפול וחינוך, וגם בני נוער וילדים – בתקופות של עומס, חרדה, קושי בשינה, בלבול, תחושת תקיעות או חרדת מבחנים.
             </p>
             <Link to="/about">
-              <Button variant="outline" size="lg" className="mb-8">
+              <Button variant="outline" size="lg" className="mb-8 text-green border-green hover:bg-green hover:text-white">
                 קראי עוד עליי
               </Button>
             </Link>

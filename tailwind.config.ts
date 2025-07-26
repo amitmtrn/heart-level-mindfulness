@@ -61,6 +61,7 @@ export default {
 					light: 'hsl(var(--earth-light))'
 				},
 				warmth: 'hsl(var(--warmth))',
+				green: 'hsl(var(--green))',
 				sidebar: {
 					DEFAULT: 'hsl(var(--sidebar-background))',
 					foreground: 'hsl(var(--sidebar-foreground))',
