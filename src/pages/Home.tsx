@@ -38,7 +38,7 @@ const Home = () => {
               <Button 
                 variant="outline" 
                 size="lg" 
-                className="border-white text-white hover:bg-white hover:text-primary px-8 py-4 text-lg"
+                className="border-white text-primary hover:bg-white hover:text-primary px-8 py-4 text-lg"
               >
                 קראי עליי
               </Button>
