@@ -32,7 +32,7 @@ const Navigation = () => {
               <Link
                 key={item.path}
                 to={item.path}
-                className={`transition-colors hover:text-primary ${
+                className={`ml-[15px] transition-colors hover:text-primary ${
                   isActive(item.path) 
                     ? "text-primary font-medium" 
                     : "text-muted-foreground"
@@ -62,7 +62,7 @@ const Navigation = () => {
                 <Link
                   key={item.path}
                   to={item.path}
-                  className={`block px-4 py-2 transition-colors hover:bg-muted rounded-md ${
+                  className={`ml-[15px] block px-4 py-2 transition-colors hover:bg-muted rounded-md ${
                     isActive(item.path) 
                       ? "text-primary font-medium bg-muted" 
                       : "text-muted-foreground"
