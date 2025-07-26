@@ -27,7 +27,7 @@ const Navigation = () => {
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center space-x-8" dir="rtl">
+          <div className="hidden md:flex items-center" dir="rtl">
             {navItems.map((item) => (
               <Link
                 key={item.path}
