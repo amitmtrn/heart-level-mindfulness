@@ -38,7 +38,7 @@ const Home = () => {
               <Button 
                 variant="outline" 
                 size="lg" 
-                className="border-white text-green hover:bg-white hover:text-primary px-8 py-4 text-lg"
+                className="border-white text-white hover:bg-white hover:text-primary px-8 py-4 text-lg"
               >
                 קראי עליי
               </Button>
@@ -58,7 +58,7 @@ const Home = () => {
               אני מלווה מבוגרים – נשים וגברים, הורים, אנשי טיפול וחינוך, וגם בני נוער וילדים – בתקופות של עומס, חרדה, קושי בשינה, בלבול, תחושת תקיעות או חרדת מבחנים.
             </p>
             <Link to="/about">
-              <Button variant="outline" size="lg" className="mb-8 text-green border-green hover:bg-green hover:text-white">
+              <Button variant="outline" size="lg" className="mb-8">
                 קראי עוד עליי
               </Button>
             </Link>

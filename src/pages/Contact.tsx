@@ -32,7 +32,7 @@ const Contact = () => {
                 <Button 
                   size="lg" 
                   className="bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-4 text-lg shadow-warm w-full"
-                  onClick={() => window.open('https://wa.me/972', '_blank')}
+                  onClick={() => window.open('https://wa.me/972547361161', '_blank')}
                 >
                   <MessageCircle className="mr-2 h-5 w-5" />
                   שלחי הודעה בווטסאפ
@@ -51,7 +51,7 @@ const Contact = () => {
                   variant="outline" 
                   size="lg" 
                   className="border-primary text-primary hover:bg-primary hover:text-primary-foreground px-8 py-4 text-lg w-full"
-                  onClick={() => window.location.href = 'mailto:contact@mindfulness.co.il'}
+                  onClick={() => window.location.href = 'mailto:efratep@gmail.com'}
                 >
                   <Mail className="mr-2 h-5 w-5" />
                   שלחי אימייל
