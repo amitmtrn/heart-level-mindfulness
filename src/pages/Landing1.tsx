@@ -139,41 +139,78 @@ const Landing1 = () => {
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               <Card className="p-6">
                 <CardContent className="text-center space-y-4">
-                  <div className="text-2xl">🌀</div>
+                  <div className="w-16 h-16 mx-auto rounded-lg overflow-hidden">
+                    <img 
+                      src="https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=peaceful child breathing meditation calm nature" 
+                      alt="תרגולי נשימה והרפיה"
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
                   <h3 className="font-semibold">תרגולי נשימה והרפיה</h3>
                 </CardContent>
               </Card>
 
               <Card className="p-6">
                 <CardContent className="text-center space-y-4">
-                  <div className="text-2xl">🎨</div>
+                  <div className="w-16 h-16 mx-auto rounded-lg overflow-hidden">
+                    <img 
+                      src="https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=child drawing art creative expression colors paintbrush" 
+                      alt="יצירה רגשית"
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
                   <h3 className="font-semibold">יצירה רגשית</h3>
                 </CardContent>
               </Card>
 
               <Card className="p-6">
                 <CardContent className="text-center space-y-4">
-                  <div className="text-2xl">🧘</div>
+                  <div className="w-16 h-16 mx-auto rounded-lg overflow-hidden">
+                    <img 
+                      src="https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=children mindful movement yoga poses focus attention games" 
+                      alt="תנועה מודעת ומשחקי קשב"
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
                   <h3 className="font-semibold">תנועה מודעת ומשחקי קשב</h3>
                 </CardContent>
               </Card>
 
               <Card className="p-6">
                 <CardContent className="text-center space-y-4">
-                  <div className="text-2xl">💬</div>
+                  <div className="w-16 h-16 mx-auto rounded-lg overflow-hidden">
+                    <img 
+                      src="https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=children talking emotional conversation circle discussion feelings" 
+                      alt="שיח רגשי בגובה העיניים"
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
                   <h3 className="font-semibold">שיח רגשי בגובה העיניים</h3>
                 </CardContent>
               </Card>
 
               <Card className="p-6">
                 <CardContent className="text-center space-y-4">
-                  <div className="text-2xl">🎲</div>
+                  <div className="w-16 h-16 mx-auto rounded-lg overflow-hidden">
+                    <img 
+                      src="https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=child imagination guided meditation dreamy clouds fantasy peaceful" 
+                      alt="תרגולי דמיון מודרך"
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
                   <h3 className="font-semibold">תרגולי דמיון מודרך</h3>
                 </CardContent>
               </Card>
 
               <Card className="p-6">
                 <CardContent className="text-center space-y-4">
+                  <div className="w-16 h-16 mx-auto rounded-lg overflow-hidden">
+                    <img 
+                      src="https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=child concentration focus attention mindful listening zen" 
+                      alt="פוקוס והקשבה"
+                      className="w-full h-full object-cover"
+                    />
+                  </div>
                   <h3 className="font-semibold">פוקוס והקשבה</h3>
                 </CardContent>
               </Card>
