@@ -11,13 +11,14 @@ const Landing1 = () => {
     <div className="min-h-screen bg-gradient-to-b from-green/20 to-background" dir="rtl">
       {/* Hero Section */}
       <section className="container mx-auto px-4 py-16 text-center relative">
-        <div className="absolute inset-0 -z-10 opacity-20">
-          <img 
-            src="https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=peaceful children sitting in circle nature mindfulness meditation garden" 
-            alt="רקע"
-            className="w-full h-full object-cover rounded-lg"
-          />
-        </div>
+        <div 
+          className="absolute inset-0 -z-10 opacity-20 bg-cover bg-center rounded-lg"
+          style={{
+            backgroundImage: "url('https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=peaceful children sitting in circle nature mindfulness meditation garden')"
+          }}
+          role="img"
+          aria-label="רקע"
+        />
         <div className="max-w-4xl mx-auto relative z-10">
           <h1 className="text-4xl md:text-6xl font-bold text-primary mb-4">
             חוג מיינדפולנס לילדים – בגובה הלב
@@ -58,13 +59,14 @@ const Landing1 = () => {
                 </p>
               </CardContent>
             </Card>
-            <div className="rounded-lg overflow-hidden">
-              <img 
-                src="https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=professional teacher mindfulness instructor children smiling warm classroom environment" 
-                alt="אפרת אביגד - מדריכת מיינדפולנס"
-                className="w-full h-64 object-cover"
-              />
-            </div>
+            <div 
+              className="rounded-lg overflow-hidden w-full h-64 bg-cover bg-center"
+              style={{
+                backgroundImage: "url('https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=professional teacher mindfulness instructor children smiling warm classroom environment')"
+              }}
+              role="img"
+              aria-label="אפרת אביגד - מדריכת מיינדפולנס"
+            />
           </div>
         </div>
       </section>
@@ -77,13 +79,14 @@ const Landing1 = () => {
               למה מיינדפולנס – ולמה דווקא עכשיו?
             </h2>
             <div className="grid md:grid-cols-2 gap-8 items-center mb-8">
-              <div className="rounded-lg overflow-hidden order-2 md:order-1">
-                <img 
-                  src="https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=child breathing deeply calm peaceful nature meditation mindfulness relaxation" 
-                  alt="ילד נושם בעמקות ברגיעה"
-                  className="w-full h-64 object-cover"
-                />
-              </div>
+              <div 
+                className="rounded-lg overflow-hidden order-2 md:order-1 w-full h-64 bg-cover bg-center"
+                style={{
+                  backgroundImage: "url('https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=child breathing deeply calm peaceful nature meditation mindfulness relaxation')"
+                }}
+                role="img"
+                aria-label="ילד נושם בעמקות ברגיעה"
+              />
               <Card className="p-8 order-1 md:order-2">
                 <CardContent className="text-right space-y-6">
                   <p className="text-lg leading-relaxed">
@@ -164,78 +167,84 @@ const Landing1 = () => {
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               <Card className="p-6">
                 <CardContent className="text-center space-y-4">
-                  <div className="w-16 h-16 mx-auto rounded-lg overflow-hidden">
-                    <img 
-                      src="https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=peaceful child breathing meditation calm nature" 
-                      alt="תרגולי נשימה והרפיה"
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
+                  <div 
+                    className="w-16 h-16 mx-auto rounded-lg overflow-hidden bg-cover bg-center"
+                    style={{
+                      backgroundImage: "url('https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=peaceful child breathing meditation calm nature')"
+                    }}
+                    role="img"
+                    aria-label="תרגולי נשימה והרפיה"
+                  />
                   <h3 className="font-semibold">תרגולי נשימה והרפיה</h3>
                 </CardContent>
               </Card>
 
               <Card className="p-6">
                 <CardContent className="text-center space-y-4">
-                  <div className="w-16 h-16 mx-auto rounded-lg overflow-hidden">
-                    <img 
-                      src="https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=child drawing art creative expression colors paintbrush" 
-                      alt="יצירה רגשית"
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
+                  <div 
+                    className="w-16 h-16 mx-auto rounded-lg overflow-hidden bg-cover bg-center"
+                    style={{
+                      backgroundImage: "url('https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=child drawing art creative expression colors paintbrush')"
+                    }}
+                    role="img"
+                    aria-label="יצירה רגשית"
+                  />
                   <h3 className="font-semibold">יצירה רגשית</h3>
                 </CardContent>
               </Card>
 
               <Card className="p-6">
                 <CardContent className="text-center space-y-4">
-                  <div className="w-16 h-16 mx-auto rounded-lg overflow-hidden">
-                    <img 
-                      src="https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=children mindful movement yoga poses focus attention games" 
-                      alt="תנועה מודעת ומשחקי קשב"
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
+                  <div 
+                    className="w-16 h-16 mx-auto rounded-lg overflow-hidden bg-cover bg-center"
+                    style={{
+                      backgroundImage: "url('https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=children mindful movement yoga poses focus attention games')"
+                    }}
+                    role="img"
+                    aria-label="תנועה מודעת ומשחקי קשב"
+                  />
                   <h3 className="font-semibold">תנועה מודעת ומשחקי קשב</h3>
                 </CardContent>
               </Card>
 
               <Card className="p-6">
                 <CardContent className="text-center space-y-4">
-                  <div className="w-16 h-16 mx-auto rounded-lg overflow-hidden">
-                    <img 
-                      src="https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=children talking emotional conversation circle discussion feelings" 
-                      alt="שיח רגשי בגובה העיניים"
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
+                  <div 
+                    className="w-16 h-16 mx-auto rounded-lg overflow-hidden bg-cover bg-center"
+                    style={{
+                      backgroundImage: "url('https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=children talking emotional conversation circle discussion feelings')"
+                    }}
+                    role="img"
+                    aria-label="שיח רגשי בגובה העיניים"
+                  />
                   <h3 className="font-semibold">שיח רגשי בגובה העיניים</h3>
                 </CardContent>
               </Card>
 
               <Card className="p-6">
                 <CardContent className="text-center space-y-4">
-                  <div className="w-16 h-16 mx-auto rounded-lg overflow-hidden">
-                    <img 
-                      src="https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=child imagination guided meditation dreamy clouds fantasy peaceful" 
-                      alt="תרגולי דמיון מודרך"
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
+                  <div 
+                    className="w-16 h-16 mx-auto rounded-lg overflow-hidden bg-cover bg-center"
+                    style={{
+                      backgroundImage: "url('https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=child imagination guided meditation dreamy clouds fantasy peaceful')"
+                    }}
+                    role="img"
+                    aria-label="תרגולי דמיון מודרך"
+                  />
                   <h3 className="font-semibold">תרגולי דמיון מודרך</h3>
                 </CardContent>
               </Card>
 
               <Card className="p-6">
                 <CardContent className="text-center space-y-4">
-                  <div className="w-16 h-16 mx-auto rounded-lg overflow-hidden">
-                    <img 
-                      src="https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=child concentration focus attention mindful listening zen" 
-                      alt="פוקוס והקשבה"
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
+                  <div 
+                    className="w-16 h-16 mx-auto rounded-lg overflow-hidden bg-cover bg-center"
+                    style={{
+                      backgroundImage: "url('https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=child concentration focus attention mindful listening zen')"
+                    }}
+                    role="img"
+                    aria-label="פוקוס והקשבה"
+                  />
                   <h3 className="font-semibold">פוקוס והקשבה</h3>
                 </CardContent>
               </Card>
@@ -259,13 +268,14 @@ const Landing1 = () => {
                 </p>
               </CardContent>
             </Card>
-            <div className="rounded-lg overflow-hidden">
-              <img 
-                src="https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=small group children age 7-10 sitting together mindfulness circle friendship" 
-                alt="קבוצת ילדים בגילאי 7-10"
-                className="w-full h-48 object-cover"
-              />
-            </div>
+            <div 
+              className="rounded-lg overflow-hidden w-full h-48 bg-cover bg-center"
+              style={{
+                backgroundImage: "url('https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=small group children age 7-10 sitting together mindfulness circle friendship')"
+              }}
+              role="img"
+              aria-label="קבוצת ילדים בגילאי 7-10"
+            />
           </div>
         </div>
       </section>
