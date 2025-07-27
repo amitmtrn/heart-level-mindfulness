@@ -1,6 +1,5 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { Leaf, Heart, Users, Star, Brain, Smile } from "lucide-react";
 
 const Landing1 = () => {
   const scrollToContact = () => {
@@ -9,11 +8,10 @@ const Landing1 = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-green/20 to-background">
+    <div className="min-h-screen bg-gradient-to-b from-green/20 to-background" dir="rtl">
       {/* Hero Section */}
       <section className="container mx-auto px-4 py-16 text-center">
         <div className="max-w-4xl mx-auto">
-          <Leaf className="mx-auto mb-6 h-16 w-16 text-green" />
           <h1 className="text-4xl md:text-6xl font-bold text-primary mb-4">
             🌿 חוג מיינדפולנס לילדים – בגובה הלב
           </h1>
@@ -90,9 +88,8 @@ const Landing1 = () => {
           </h2>
           <div className="grid md:grid-cols-2 gap-6">
             <Card className="p-6 hover:shadow-lg transition-shadow">
-              <CardContent className="flex items-center space-x-4 space-x-reverse">
-                <Brain className="h-8 w-8 text-green flex-shrink-0" />
-                <div className="text-right">
+              <CardContent className="text-right">
+                <div>
                   <h3 className="font-semibold mb-2">שיפור בקשב ובריכוז</h3>
                   <p className="text-sm text-muted-foreground">פיתוח כישורי למידה ופוקוס</p>
                 </div>
@@ -100,9 +97,8 @@ const Landing1 = () => {
             </Card>
 
             <Card className="p-6 hover:shadow-lg transition-shadow">
-              <CardContent className="flex items-center space-x-4 space-x-reverse">
-                <Heart className="h-8 w-8 text-green flex-shrink-0" />
-                <div className="text-right">
+              <CardContent className="text-right">
+                <div>
                   <h3 className="font-semibold mb-2">הפחתת תגובות אימפולסיביות</h3>
                   <p className="text-sm text-muted-foreground">כלים לוויסות רגשי והרגעה עצמית</p>
                 </div>
@@ -110,9 +106,8 @@ const Landing1 = () => {
             </Card>
 
             <Card className="p-6 hover:shadow-lg transition-shadow">
-              <CardContent className="flex items-center space-x-4 space-x-reverse">
-                <Star className="h-8 w-8 text-green flex-shrink-0" />
-                <div className="text-right">
+              <CardContent className="text-right">
+                <div>
                   <h3 className="font-semibold mb-2">חיזוק הביטחון העצמי</h3>
                   <p className="text-sm text-muted-foreground">השליטה הפנימית והאמון בעצמי</p>
                 </div>
@@ -120,9 +115,8 @@ const Landing1 = () => {
             </Card>
 
             <Card className="p-6 hover:shadow-lg transition-shadow">
-              <CardContent className="flex items-center space-x-4 space-x-reverse">
-                <Users className="h-8 w-8 text-green flex-shrink-0" />
-                <div className="text-right">
+              <CardContent className="text-right">
+                <div>
                   <h3 className="font-semibold mb-2">הקשבה לעצמי ולאחר</h3>
                   <p className="text-sm text-muted-foreground">פיתוח יכולות חברתיות ורגשיות</p>
                 </div>
@@ -180,7 +174,6 @@ const Landing1 = () => {
 
               <Card className="p-6">
                 <CardContent className="text-center space-y-4">
-                  <Smile className="h-8 w-8 text-green mx-auto" />
                   <h3 className="font-semibold">פוקוס והקשבה</h3>
                 </CardContent>
               </Card>
