@@ -13,7 +13,7 @@ const Landing1 = () => {
       <section className="container mx-auto px-4 py-16 text-center">
         <div className="max-w-4xl mx-auto">
           <h1 className="text-4xl md:text-6xl font-bold text-primary mb-4">
-            🌿 חוג מיינדפולנס לילדים – בגובה הלב
+            חוג מיינדפולנס לילדים – בגובה הלב
           </h1>
           <p className="text-xl md:text-2xl text-muted-foreground mb-6 italic">
             לילדים בכיתות ב'–ד' (גילאי 7–10)
