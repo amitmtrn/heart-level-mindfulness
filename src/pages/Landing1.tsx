@@ -1,0 +1,264 @@
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+import { Leaf, Heart, Users, Star, Brain, Smile } from "lucide-react";
+
+const Landing1 = () => {
+  const scrollToContact = () => {
+    const contactSection = document.getElementById('contact-section');
+    contactSection?.scrollIntoView({ behavior: 'smooth' });
+  };
+
+  return (
+    <div className="min-h-screen bg-gradient-to-b from-green/20 to-background">
+      {/* Hero Section */}
+      <section className="container mx-auto px-4 py-16 text-center">
+        <div className="max-w-4xl mx-auto">
+          <Leaf className="mx-auto mb-6 h-16 w-16 text-green" />
+          <h1 className="text-4xl md:text-6xl font-bold text-primary mb-4">
+            🌿 חוג מיינדפולנס לילדים – בגובה הלב
+          </h1>
+          <p className="text-xl md:text-2xl text-muted-foreground mb-6 italic">
+            לילדים בכיתות ב'–ד' (גילאי 7–10)
+          </p>
+          <p className="text-lg md:text-xl text-muted-foreground mb-8">
+            מרחב רגשי וחווייתי לחיזוק הקשב, הרוגע והביטחון הפנימי
+          </p>
+          
+          <Button 
+            onClick={scrollToContact}
+            size="lg" 
+            className="px-8 py-4 text-lg"
+          >
+            הצטרפו לחוג
+          </Button>
+        </div>
+      </section>
+
+      {/* About Section */}
+      <section className="container mx-auto px-4 py-16">
+        <div className="max-w-4xl mx-auto text-center">
+          <h2 className="text-3xl md:text-4xl font-bold text-primary mb-8">
+            נעים להכיר
+          </h2>
+          <Card className="p-8 mb-12">
+            <CardContent className="space-y-6 text-right">
+              <p className="text-lg leading-relaxed">
+                שמי <strong>אפרת אביגד</strong><br />
+                מורה ותיקה, מדריכת מיינדפולנס מוסמכת ממכון וינגייט ומטפלת תודעתית.
+              </p>
+              <p className="text-lg leading-relaxed">
+                אני בעלת <strong>תואר שני בחינוך מיוחד</strong>, עם ניסיון רב בעבודה עם ילדים בעלי קשיי ויסות, קשב, ריכוז ורגש.
+                בשנים האחרונות הנחיתי <strong>חוגי מיינדפולנס בבתי ספר</strong> וראיתי מקרוב איך גם ילדים שמתקשים להירגע או להתרכז – מצליחים ללמוד לעצור, לנשום, ולהתחבר לעצמם.
+              </p>
+            </CardContent>
+          </Card>
+        </div>
+      </section>
+
+      {/* Why Mindfulness Section */}
+      <section className="bg-secondary/30 py-16">
+        <div className="container mx-auto px-4">
+          <div className="max-w-4xl mx-auto">
+            <h2 className="text-3xl md:text-4xl font-bold text-primary mb-8 text-center">
+              למה מיינדפולנס – ולמה דווקא עכשיו?
+            </h2>
+            <Card className="p-8 mb-8">
+              <CardContent className="text-right space-y-6">
+                <p className="text-lg leading-relaxed">
+                  מאז ה־7 באוקטובר, כולנו – ובעיקר הילדים – חיים בתוך מציאות של <strong>חוסר ודאות, רגישות מתמשכת ועומס רגשי</strong>.
+                  גם אם הם לא תמיד מבטאים את זה במילים – זה ניכר בהתנהגות, בקשיים להתרכז, ברגשות חזקים או בתגובות מהירות.
+                </p>
+                <p className="text-lg leading-relaxed">
+                  <strong>תרגול מיינדפולנס</strong> מעניק לילדים כלים פשוטים ונגישים:
+                </p>
+                <ul className="text-lg space-y-2 list-none">
+                  <li>• להירגע מבפנים</li>
+                  <li>• לשים לב למה שהם מרגישים</li>
+                  <li>• ולבחור תגובה – במקום להגיב באוטומט</li>
+                </ul>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* Benefits Section */}
+      <section className="container mx-auto px-4 py-16">
+        <div className="max-w-4xl mx-auto">
+          <h2 className="text-3xl md:text-4xl font-bold text-primary mb-12 text-center">
+            מה החוג נותן?
+          </h2>
+          <div className="grid md:grid-cols-2 gap-6">
+            <Card className="p-6 hover:shadow-lg transition-shadow">
+              <CardContent className="flex items-center space-x-4 space-x-reverse">
+                <Brain className="h-8 w-8 text-green flex-shrink-0" />
+                <div className="text-right">
+                  <h3 className="font-semibold mb-2">שיפור בקשב ובריכוז</h3>
+                  <p className="text-sm text-muted-foreground">פיתוח כישורי למידה ופוקוס</p>
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="p-6 hover:shadow-lg transition-shadow">
+              <CardContent className="flex items-center space-x-4 space-x-reverse">
+                <Heart className="h-8 w-8 text-green flex-shrink-0" />
+                <div className="text-right">
+                  <h3 className="font-semibold mb-2">הפחתת תגובות אימפולסיביות</h3>
+                  <p className="text-sm text-muted-foreground">כלים לוויסות רגשי והרגעה עצמית</p>
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="p-6 hover:shadow-lg transition-shadow">
+              <CardContent className="flex items-center space-x-4 space-x-reverse">
+                <Star className="h-8 w-8 text-green flex-shrink-0" />
+                <div className="text-right">
+                  <h3 className="font-semibold mb-2">חיזוק הביטחון העצמי</h3>
+                  <p className="text-sm text-muted-foreground">השליטה הפנימית והאמון בעצמי</p>
+                </div>
+              </CardContent>
+            </Card>
+
+            <Card className="p-6 hover:shadow-lg transition-shadow">
+              <CardContent className="flex items-center space-x-4 space-x-reverse">
+                <Users className="h-8 w-8 text-green flex-shrink-0" />
+                <div className="text-right">
+                  <h3 className="font-semibold mb-2">הקשבה לעצמי ולאחר</h3>
+                  <p className="text-sm text-muted-foreground">פיתוח יכולות חברתיות ורגשיות</p>
+                </div>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* What Happens Section */}
+      <section className="bg-secondary/30 py-16">
+        <div className="container mx-auto px-4">
+          <div className="max-w-4xl mx-auto text-center">
+            <h2 className="text-3xl md:text-4xl font-bold text-primary mb-12">
+              מה קורה בכל מפגש?
+            </h2>
+            <p className="text-lg mb-8 text-center">
+              במרחב רגוע ומכיל, הילדים חווים:
+            </p>
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+              <Card className="p-6">
+                <CardContent className="text-center space-y-4">
+                  <div className="text-2xl">🌀</div>
+                  <h3 className="font-semibold">תרגולי נשימה והרפיה</h3>
+                </CardContent>
+              </Card>
+
+              <Card className="p-6">
+                <CardContent className="text-center space-y-4">
+                  <div className="text-2xl">🎨</div>
+                  <h3 className="font-semibold">יצירה רגשית</h3>
+                </CardContent>
+              </Card>
+
+              <Card className="p-6">
+                <CardContent className="text-center space-y-4">
+                  <div className="text-2xl">🧘</div>
+                  <h3 className="font-semibold">תנועה מודעת ומשחקי קשב</h3>
+                </CardContent>
+              </Card>
+
+              <Card className="p-6">
+                <CardContent className="text-center space-y-4">
+                  <div className="text-2xl">💬</div>
+                  <h3 className="font-semibold">שיח רגשי בגובה העיניים</h3>
+                </CardContent>
+              </Card>
+
+              <Card className="p-6">
+                <CardContent className="text-center space-y-4">
+                  <div className="text-2xl">🎲</div>
+                  <h3 className="font-semibold">תרגולי דמיון מודרך</h3>
+                </CardContent>
+              </Card>
+
+              <Card className="p-6">
+                <CardContent className="text-center space-y-4">
+                  <Smile className="h-8 w-8 text-green mx-auto" />
+                  <h3 className="font-semibold">פוקוס והקשבה</h3>
+                </CardContent>
+              </Card>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Age Group Section */}
+      <section className="container mx-auto px-4 py-16">
+        <div className="max-w-2xl mx-auto text-center">
+          <h2 className="text-3xl font-bold text-primary mb-8">
+            קבוצת גיל
+          </h2>
+          <Card className="p-8 bg-yellow-50 border-yellow-200">
+            <CardContent className="space-y-4">
+              <div className="text-2xl">🟡</div>
+              <h3 className="text-xl font-semibold">גילאי 7–10 | כיתות ב'–ד'</h3>
+              <p className="text-lg">
+                הקבוצה קטנה ואינטימית – מקום שבו כל ילד וילדה מרגישים שרואים אותם.
+              </p>
+            </CardContent>
+          </Card>
+        </div>
+      </section>
+
+      {/* Call to Action */}
+      <section className="bg-primary/10 py-16">
+        <div className="container mx-auto px-4 text-center">
+          <div className="max-w-3xl mx-auto">
+            <p className="text-xl mb-8">
+              אני מזמינה אתכם להצטרף לחוג ששם את הילד במרכז – בגובה הלב ובקצב שלו.
+            </p>
+            <Button 
+              onClick={scrollToContact}
+              size="lg" 
+              className="px-8 py-4 text-lg mb-8"
+            >
+              הצטרפו עכשיו
+            </Button>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <section id="contact-section" className="bg-secondary py-16">
+        <div className="container mx-auto px-4 text-center">
+          <div className="max-w-2xl mx-auto">
+            <p className="text-lg mb-4">בברכה,</p>
+            <h3 className="text-2xl font-bold text-primary mb-4">אפרת אביגד</h3>
+            <p className="text-muted-foreground mb-8">
+              מורה | מדריכת מיינדפולנס לילדים ונוער | מטפלת תודעתית<br />
+              <strong>בעלת תואר שני בחינוך מיוחד</strong>
+            </p>
+            
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <Button 
+                variant="default" 
+                size="lg"
+                onClick={() => window.open('https://wa.me/972540000000', '_blank')}
+                className="px-8 py-4"
+              >
+                יצירת קשר בווטסאפ
+              </Button>
+              <Button 
+                variant="outline" 
+                size="lg"
+                onClick={() => window.open('mailto:efrat@example.com', '_blank')}
+                className="px-8 py-4"
+              >
+                שליחת מייל
+              </Button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+};
+
+export default Landing1;
