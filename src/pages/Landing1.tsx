@@ -10,8 +10,15 @@ const Landing1 = () => {
   return (
     <div className="min-h-screen bg-gradient-to-b from-green/20 to-background" dir="rtl">
       {/* Hero Section */}
-      <section className="container mx-auto px-4 py-16 text-center">
-        <div className="max-w-4xl mx-auto">
+      <section className="container mx-auto px-4 py-16 text-center relative">
+        <div className="absolute inset-0 -z-10 opacity-20">
+          <img 
+            src="https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=peaceful children sitting in circle nature mindfulness meditation garden" 
+            alt="רקע"
+            className="w-full h-full object-cover rounded-lg"
+          />
+        </div>
+        <div className="max-w-4xl mx-auto relative z-10">
           <h1 className="text-4xl md:text-6xl font-bold text-primary mb-4">
             חוג מיינדפולנס לילדים – בגובה הלב
           </h1>
@@ -38,18 +45,27 @@ const Landing1 = () => {
           <h2 className="text-3xl md:text-4xl font-bold text-primary mb-8">
             נעים להכיר
           </h2>
-          <Card className="p-8 mb-12">
-            <CardContent className="space-y-6 text-right">
-              <p className="text-lg leading-relaxed">
-                שמי <strong>אפרת אביגד</strong><br />
-                מורה ותיקה, מדריכת מיינדפולנס מוסמכת ממכון וינגייט ומטפלת תודעתית.
-              </p>
-              <p className="text-lg leading-relaxed">
-                אני בעלת <strong>תואר שני בחינוך מיוחד</strong>, עם ניסיון רב בעבודה עם ילדים בעלי קשיי ויסות, קשב, ריכוז ורגש.
-                בשנים האחרונות הנחיתי <strong>חוגי מיינדפולנס בבתי ספר</strong> וראיתי מקרוב איך גם ילדים שמתקשים להירגע או להתרכז – מצליחים ללמוד לעצור, לנשום, ולהתחבר לעצמם.
-              </p>
-            </CardContent>
-          </Card>
+          <div className="grid md:grid-cols-2 gap-8 items-center mb-12">
+            <Card className="p-8">
+              <CardContent className="space-y-6 text-right">
+                <p className="text-lg leading-relaxed">
+                  שמי <strong>אפרת אביגד</strong><br />
+                  מורה ותיקה, מדריכת מיינדפולנס מוסמכת ממכון וינגייט ומטפלת תודעתית.
+                </p>
+                <p className="text-lg leading-relaxed">
+                  אני בעלת <strong>תואר שני בחינוך מיוחד</strong>, עם ניסיון רב בעבודה עם ילדים בעלי קשיי ויסות, קשב, ריכוז ורגש.
+                  בשנים האחרונות הנחיתי <strong>חוגי מיינדפולנס בבתי ספר</strong> וראיתי מקרוב איך גם ילדים שמתקשים להירגע או להתרכז – מצליחים ללמוד לעצור, לנשום, ולהתחבר לעצמם.
+                </p>
+              </CardContent>
+            </Card>
+            <div className="rounded-lg overflow-hidden">
+              <img 
+                src="https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=professional teacher mindfulness instructor children smiling warm classroom environment" 
+                alt="אפרת אביגד - מדריכת מיינדפולנס"
+                className="w-full h-64 object-cover"
+              />
+            </div>
+          </div>
         </div>
       </section>
 
@@ -60,22 +76,31 @@ const Landing1 = () => {
             <h2 className="text-3xl md:text-4xl font-bold text-primary mb-8 text-center">
               למה מיינדפולנס – ולמה דווקא עכשיו?
             </h2>
-            <Card className="p-8 mb-8">
-              <CardContent className="text-right space-y-6">
-                <p className="text-lg leading-relaxed">
-                  מאז ה־7 באוקטובר, כולנו – ובעיקר הילדים – חיים בתוך מציאות של <strong>חוסר ודאות, רגישות מתמשכת ועומס רגשי</strong>.
-                  גם אם הם לא תמיד מבטאים את זה במילים – זה ניכר בהתנהגות, בקשיים להתרכז, ברגשות חזקים או בתגובות מהירות.
-                </p>
-                <p className="text-lg leading-relaxed">
-                  <strong>תרגול מיינדפולנס</strong> מעניק לילדים כלים פשוטים ונגישים:
-                </p>
-                <ul className="text-lg space-y-2 list-none">
-                  <li>• להירגע מבפנים</li>
-                  <li>• לשים לב למה שהם מרגישים</li>
-                  <li>• ולבחור תגובה – במקום להגיב באוטומט</li>
-                </ul>
-              </CardContent>
-            </Card>
+            <div className="grid md:grid-cols-2 gap-8 items-center mb-8">
+              <div className="rounded-lg overflow-hidden order-2 md:order-1">
+                <img 
+                  src="https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=child breathing deeply calm peaceful nature meditation mindfulness relaxation" 
+                  alt="ילד נושם בעמקות ברגיעה"
+                  className="w-full h-64 object-cover"
+                />
+              </div>
+              <Card className="p-8 order-1 md:order-2">
+                <CardContent className="text-right space-y-6">
+                  <p className="text-lg leading-relaxed">
+                    מאז ה־7 באוקטובר, כולנו – ובעיקר הילדים – חיים בתוך מציאות של <strong>חוסר ודאות, רגישות מתמשכת ועומס רגשי</strong>.
+                    גם אם הם לא תמיד מבטאים את זה במילים – זה ניכר בהתנהגות, בקשיים להתרכז, ברגשות חזקים או בתגובות מהירות.
+                  </p>
+                  <p className="text-lg leading-relaxed">
+                    <strong>תרגול מיינדפולנס</strong> מעניק לילדים כלים פשוטים ונגישים:
+                  </p>
+                  <ul className="text-lg space-y-2 list-none">
+                    <li>• להירגע מבפנים</li>
+                    <li>• לשים לב למה שהם מרגישים</li>
+                    <li>• ולבחור תגובה – במקום להגיב באוטומט</li>
+                  </ul>
+                </CardContent>
+              </Card>
+            </div>
           </div>
         </div>
       </section>
@@ -225,15 +250,23 @@ const Landing1 = () => {
           <h2 className="text-3xl font-bold text-primary mb-8">
             קבוצת גיל
           </h2>
-          <Card className="p-8 bg-yellow-50 border-yellow-200">
-            <CardContent className="space-y-4">
-              <div className="text-2xl">🟡</div>
-              <h3 className="text-xl font-semibold">גילאי 7–10 | כיתות ב'–ד'</h3>
-              <p className="text-lg">
-                הקבוצה קטנה ואינטימית – מקום שבו כל ילד וילדה מרגישים שרואים אותם.
-              </p>
-            </CardContent>
-          </Card>
+          <div className="grid md:grid-cols-2 gap-8 items-center">
+            <Card className="p-8 bg-yellow-50 border-yellow-200">
+              <CardContent className="space-y-4">
+                <h3 className="text-xl font-semibold">גילאי 7–10 | כיתות ב'–ד'</h3>
+                <p className="text-lg">
+                  הקבוצה קטנה ואינטימית – מקום שבו כל ילד וילדה מרגישים שרואים אותם.
+                </p>
+              </CardContent>
+            </Card>
+            <div className="rounded-lg overflow-hidden">
+              <img 
+                src="https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=small group children age 7-10 sitting together mindfulness circle friendship" 
+                alt="קבוצת ילדים בגילאי 7-10"
+                className="w-full h-48 object-cover"
+              />
+            </div>
+          </div>
         </div>
       </section>
 
