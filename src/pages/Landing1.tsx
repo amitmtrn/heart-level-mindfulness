@@ -8,98 +8,116 @@ const Landing1 = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-green/20 to-background" dir="rtl">
+    <div className="min-h-screen bg-gradient-hero" dir="rtl">
       {/* Hero Section */}
-      <section className="container mx-auto px-4 py-16 text-center relative">
+      <section className="container mx-auto px-4 py-20 text-center relative overflow-hidden">
         <div 
-          className="absolute inset-0 -z-10 opacity-20 bg-cover bg-center rounded-lg"
+          className="absolute inset-0 -z-10 opacity-30 bg-cover bg-center"
           style={{
-            backgroundImage: "url('https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=peaceful children sitting in circle nature mindfulness meditation garden')"
+            backgroundImage: "url('https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=peaceful children sitting in circle nature mindfulness meditation garden soft light golden hour')"
           }}
           role="img"
           aria-label="רקע"
         />
-        <div className="max-w-4xl mx-auto relative z-10">
-          <h1 className="text-4xl md:text-6xl font-bold text-primary mb-4">
-            חוג מיינדפולנס לילדים – בגובה הלב
-          </h1>
-          <p className="text-xl md:text-2xl text-muted-foreground mb-6 italic">
-            לילדים בכיתות ב'–ד' (גילאי 7–10)
-          </p>
-          <p className="text-lg md:text-xl text-muted-foreground mb-8">
-            מרחב רגשי וחווייתי לחיזוק הקשב, הרוגע והביטחון הפנימי
-          </p>
-          
-          <Button 
-            onClick={scrollToContact}
-            size="lg" 
-            className="px-8 py-4 text-lg"
-          >
-            הצטרפו לחוג
-          </Button>
+        <div className="absolute inset-0 -z-5 bg-gradient-to-b from-cream/80 via-sage-light/60 to-warmth-light/70"></div>
+        <div className="max-w-5xl mx-auto relative z-10 animate-fade-in">
+          <div className="bg-gradient-card backdrop-blur-sm rounded-3xl p-8 md:p-12 shadow-hero border border-sage-light/30">
+            <h1 className="text-5xl md:text-7xl font-bold bg-gradient-to-r from-sage-dark to-green bg-clip-text text-transparent mb-6 leading-tight">
+              חוג מיינדפולנס לילדים – בגובה הלב
+            </h1>
+            <p className="text-2xl md:text-3xl text-sage-dark mb-8 italic font-medium">
+              לילדים בכיתות ב'–ד' (גילאי 7–10)
+            </p>
+            <p className="text-xl md:text-2xl text-muted-foreground mb-10 leading-relaxed">
+              מרחב רגשי וחווייתי לחיזוק הקשב, הרוגע והביטחון הפנימי
+            </p>
+            
+            <Button 
+              onClick={scrollToContact}
+              size="lg" 
+              className="px-12 py-6 text-xl bg-gradient-to-r from-sage to-green hover:from-sage-dark hover:to-green-light shadow-warm hover:shadow-hero transition-all duration-300 transform hover:scale-105"
+            >
+              הצטרפו לחוג
+            </Button>
+          </div>
         </div>
       </section>
 
       {/* About Section */}
-      <section className="container mx-auto px-4 py-16">
-        <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-primary mb-8">
-            נעים להכיר
-          </h2>
-          <div className="grid md:grid-cols-2 gap-8 items-center mb-12">
-            <Card className="p-8">
-              <CardContent className="space-y-6 text-right">
-                <p className="text-lg leading-relaxed">
-                  שמי <strong>אפרת אביגד</strong><br />
-                  מורה ותיקה, מדריכת מיינדפולנס מוסמכת ממכון וינגייט ומטפלת תודעתית.
-                </p>
-                <p className="text-lg leading-relaxed">
-                  אני בעלת <strong>תואר שני בחינוך מיוחד</strong>, עם ניסיון רב בעבודה עם ילדים בעלי קשיי ויסות, קשב, ריכוז ורגש.
-                  בשנים האחרונות הנחיתי <strong>חוגי מיינדפולנס בבתי ספר</strong> וראיתי מקרוב איך גם ילדים שמתקשים להירגע או להתרכז – מצליחים ללמוד לעצור, לנשום, ולהתחבר לעצמם.
-                </p>
-              </CardContent>
-            </Card>
-            <div 
-              className="rounded-lg overflow-hidden w-full h-64 bg-cover bg-center"
-              style={{
-                backgroundImage: "url('https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=professional teacher mindfulness instructor children smiling warm classroom environment')"
-              }}
-              role="img"
-              aria-label="אפרת אביגד - מדריכת מיינדפולנס"
-            />
+      <section className="bg-gradient-section py-20">
+        <div className="container mx-auto px-4">
+          <div className="max-w-6xl mx-auto text-center">
+            <h2 className="text-4xl md:text-5xl font-bold text-sage-dark mb-12 animate-slide-up">
+              נעים להכיר
+            </h2>
+            <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
+              <Card className="p-10 bg-gradient-card backdrop-blur-sm shadow-card border-sage-light/40 hover:shadow-warm transition-all duration-300">
+                <CardContent className="space-y-8 text-right">
+                  <p className="text-xl leading-relaxed text-foreground">
+                    שמי <strong className="text-sage-dark text-2xl">אפרת אביגד</strong><br />
+                    מורה ותיקה, מדריכת מיינדפולנס מוסמכת ממכון וינגייט ומטפלת תודעתית.
+                  </p>
+                  <p className="text-lg leading-relaxed text-muted-foreground">
+                    אני בעלת <strong className="text-green">תואר שני בחינוך מיוחד</strong>, עם ניסיון רב בעבודה עם ילדים בעלי קשיי ויסות, קשב, ריכוז ורגש.
+                    בשנים האחרונות הנחיתי <strong className="text-sage-dark">חוגי מיינדפולנס בבתי ספר</strong> וראיתי מקרוב איך גם ילדים שמתקשים להירגע או להתרכז – מצליחים ללמוד לעצור, לנשום, ולהתחבר לעצמם.
+                  </p>
+                </CardContent>
+              </Card>
+              <div 
+                className="rounded-2xl overflow-hidden w-full h-80 bg-cover bg-center shadow-warm relative group"
+                style={{
+                  backgroundImage: "url('https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=professional teacher mindfulness instructor children smiling warm classroom environment natural light serene')"
+                }}
+                role="img"
+                aria-label="אפרת אביגד - מדריכת מיינדפולנס"
+              >
+                <div className="absolute inset-0 bg-gradient-to-t from-sage-dark/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
       {/* Why Mindfulness Section */}
-      <section className="bg-secondary/30 py-16">
+      <section className="bg-gradient-warmth py-20">
         <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto">
-            <h2 className="text-3xl md:text-4xl font-bold text-primary mb-8 text-center">
+          <div className="max-w-6xl mx-auto">
+            <h2 className="text-4xl md:text-5xl font-bold text-sage-dark mb-12 text-center animate-slide-up">
               למה מיינדפולנס – ולמה דווקא עכשיו?
             </h2>
-            <div className="grid md:grid-cols-2 gap-8 items-center mb-8">
+            <div className="grid md:grid-cols-2 gap-12 items-center mb-12">
               <div 
-                className="rounded-lg overflow-hidden order-2 md:order-1 w-full h-64 bg-cover bg-center"
+                className="rounded-2xl overflow-hidden order-2 md:order-1 w-full h-80 bg-cover bg-center shadow-warm relative group"
                 style={{
-                  backgroundImage: "url('https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=child breathing deeply calm peaceful nature meditation mindfulness relaxation')"
+                  backgroundImage: "url('https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=child breathing deeply calm peaceful nature meditation mindfulness relaxation golden sunlight serene forest')"
                 }}
                 role="img"
                 aria-label="ילד נושם בעמקות ברגיעה"
-              />
-              <Card className="p-8 order-1 md:order-2">
-                <CardContent className="text-right space-y-6">
-                  <p className="text-lg leading-relaxed">
-                    מאז ה־7 באוקטובר, כולנו – ובעיקר הילדים – חיים בתוך מציאות של <strong>חוסר ודאות, רגישות מתמשכת ועומס רגשי</strong>.
+              >
+                <div className="absolute inset-0 bg-gradient-to-t from-green/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              </div>
+              <Card className="p-10 order-1 md:order-2 bg-gradient-card backdrop-blur-sm shadow-card border-warmth/40">
+                <CardContent className="text-right space-y-8">
+                  <p className="text-xl leading-relaxed text-foreground">
+                    מאז ה־7 באוקטובר, כולנו – ובעיקר הילדים – חיים בתוך מציאות של <strong className="text-sage-dark">חוסר ודאות, רגישות מתמשכת ועומס רגשי</strong>.
                     גם אם הם לא תמיד מבטאים את זה במילים – זה ניכר בהתנהגות, בקשיים להתרכז, ברגשות חזקים או בתגובות מהירות.
                   </p>
-                  <p className="text-lg leading-relaxed">
-                    <strong>תרגול מיינדפולנס</strong> מעניק לילדים כלים פשוטים ונגישים:
+                  <p className="text-lg leading-relaxed text-muted-foreground">
+                    <strong className="text-green text-xl">תרגול מיינדפולנס</strong> מעניק לילדים כלים פשוטים ונגישים:
                   </p>
-                  <ul className="text-lg space-y-2 list-none">
-                    <li>• להירגע מבפנים</li>
-                    <li>• לשים לב למה שהם מרגישים</li>
-                    <li>• ולבחור תגובה – במקום להגיב באוטומט</li>
+                  <ul className="text-lg space-y-4 list-none">
+                    <li className="flex items-center gap-3 text-sage-dark">
+                      <span className="w-2 h-2 bg-green rounded-full"></span>
+                      להירגע מבפנים
+                    </li>
+                    <li className="flex items-center gap-3 text-sage-dark">
+                      <span className="w-2 h-2 bg-green rounded-full"></span>
+                      לשים לב למה שהם מרגישים
+                    </li>
+                    <li className="flex items-center gap-3 text-sage-dark">
+                      <span className="w-2 h-2 bg-green rounded-full"></span>
+                      ולבחור תגובה – במקום להגיב באוטומט
+                    </li>
                   </ul>
                 </CardContent>
               </Card>
@@ -109,47 +127,61 @@ const Landing1 = () => {
       </section>
 
       {/* Benefits Section */}
-      <section className="container mx-auto px-4 py-16">
-        <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold text-primary mb-12 text-center">
-            מה החוג נותן?
-          </h2>
-          <div className="grid md:grid-cols-2 gap-6">
-            <Card className="p-6 hover:shadow-lg transition-shadow">
-              <CardContent className="text-right">
-                <div>
-                  <h3 className="font-semibold mb-2">שיפור בקשב ובריכוז</h3>
-                  <p className="text-sm text-muted-foreground">פיתוח כישורי למידה ופוקוס</p>
-                </div>
-              </CardContent>
-            </Card>
+      <section className="bg-gradient-section py-20">
+        <div className="container mx-auto px-4">
+          <div className="max-w-6xl mx-auto">
+            <h2 className="text-4xl md:text-5xl font-bold text-sage-dark mb-16 text-center animate-slide-up">
+              מה החוג נותן?
+            </h2>
+            <div className="grid md:grid-cols-2 gap-8">
+              <Card className="p-8 hover:shadow-warm transition-all duration-300 bg-gradient-card backdrop-blur-sm border-sage-light/40 group hover:scale-105">
+                <CardContent className="text-right">
+                  <div className="space-y-4">
+                    <div className="w-12 h-12 bg-gradient-to-r from-green to-sage rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+                      <span className="text-white text-xl">🎯</span>
+                    </div>
+                    <h3 className="text-xl font-bold text-sage-dark mb-3">שיפור בקשב ובריכוז</h3>
+                    <p className="text-muted-foreground leading-relaxed">פיתוח כישורי למידה ופוקוס להצלחה אקדמית וחברתית</p>
+                  </div>
+                </CardContent>
+              </Card>
 
-            <Card className="p-6 hover:shadow-lg transition-shadow">
-              <CardContent className="text-right">
-                <div>
-                  <h3 className="font-semibold mb-2">הפחתת תגובות אימפולסיביות</h3>
-                  <p className="text-sm text-muted-foreground">כלים לוויסות רגשי והרגעה עצמית</p>
-                </div>
-              </CardContent>
-            </Card>
+              <Card className="p-8 hover:shadow-warm transition-all duration-300 bg-gradient-card backdrop-blur-sm border-sage-light/40 group hover:scale-105">
+                <CardContent className="text-right">
+                  <div className="space-y-4">
+                    <div className="w-12 h-12 bg-gradient-to-r from-earth to-warmth rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+                      <span className="text-white text-xl">🧘</span>
+                    </div>
+                    <h3 className="text-xl font-bold text-sage-dark mb-3">הפחתת תגובות אימפולסיביות</h3>
+                    <p className="text-muted-foreground leading-relaxed">כלים לוויסות רגשי והרגעה עצמית בזמן קושי</p>
+                  </div>
+                </CardContent>
+              </Card>
 
-            <Card className="p-6 hover:shadow-lg transition-shadow">
-              <CardContent className="text-right">
-                <div>
-                  <h3 className="font-semibold mb-2">חיזוק הביטחון העצמי</h3>
-                  <p className="text-sm text-muted-foreground">השליטה הפנימית והאמון בעצמי</p>
-                </div>
-              </CardContent>
-            </Card>
+              <Card className="p-8 hover:shadow-warm transition-all duration-300 bg-gradient-card backdrop-blur-sm border-sage-light/40 group hover:scale-105">
+                <CardContent className="text-right">
+                  <div className="space-y-4">
+                    <div className="w-12 h-12 bg-gradient-to-r from-sage to-green-light rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+                      <span className="text-white text-xl">💪</span>
+                    </div>
+                    <h3 className="text-xl font-bold text-sage-dark mb-3">חיזוק הביטחון העצמי</h3>
+                    <p className="text-muted-foreground leading-relaxed">בניית שליטה פנימית ואמון בעצמי לכל מצב</p>
+                  </div>
+                </CardContent>
+              </Card>
 
-            <Card className="p-6 hover:shadow-lg transition-shadow">
-              <CardContent className="text-right">
-                <div>
-                  <h3 className="font-semibold mb-2">הקשבה לעצמי ולאחר</h3>
-                  <p className="text-sm text-muted-foreground">פיתוח יכולות חברתיות ורגשיות</p>
-                </div>
-              </CardContent>
-            </Card>
+              <Card className="p-8 hover:shadow-warm transition-all duration-300 bg-gradient-card backdrop-blur-sm border-sage-light/40 group hover:scale-105">
+                <CardContent className="text-right">
+                  <div className="space-y-4">
+                    <div className="w-12 h-12 bg-gradient-to-r from-warmth to-lavender rounded-full flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+                      <span className="text-white text-xl">❤️</span>
+                    </div>
+                    <h3 className="text-xl font-bold text-sage-dark mb-3">הקשבה לעצמי ולאחר</h3>
+                    <p className="text-muted-foreground leading-relaxed">פיתוח יכולות חברתיות ורגשיות לקשרים בריאים</p>
+                  </div>
+                </CardContent>
+              </Card>
+            </div>
           </div>
         </div>
       </section>
@@ -281,51 +313,56 @@ const Landing1 = () => {
       </section>
 
       {/* Call to Action */}
-      <section className="bg-primary/10 py-16">
-        <div className="container mx-auto px-4 text-center">
-          <div className="max-w-3xl mx-auto">
-            <p className="text-xl mb-8">
-              אני מזמינה אתכם להצטרף לחוג ששם את הילד במרכז – בגובה הלב ובקצב שלו.
-            </p>
-            <Button 
-              onClick={scrollToContact}
-              size="lg" 
-              className="px-8 py-4 text-lg mb-8"
-            >
-              הצטרפו עכשיו
-            </Button>
+      <section className="bg-gradient-hero py-20 relative overflow-hidden">
+        <div className="absolute inset-0 bg-gradient-to-r from-sage-light/30 to-warmth-light/30"></div>
+        <div className="container mx-auto px-4 text-center relative z-10">
+          <div className="max-w-4xl mx-auto">
+            <div className="bg-gradient-card backdrop-blur-sm rounded-3xl p-10 md:p-16 shadow-hero border border-sage-light/30">
+              <p className="text-2xl md:text-3xl mb-10 leading-relaxed text-sage-dark font-medium">
+                אני מזמינה אתכם להצטרף לחוג ששם את הילד במרכז – בגובה הלב ובקצב שלו.
+              </p>
+              <Button 
+                onClick={scrollToContact}
+                size="lg" 
+                className="px-12 py-6 text-xl bg-gradient-to-r from-green to-sage hover:from-green-light hover:to-sage-dark shadow-warm hover:shadow-hero transition-all duration-300 transform hover:scale-105 mb-8"
+              >
+                הצטרפו עכשיו
+              </Button>
+            </div>
           </div>
         </div>
       </section>
 
       {/* Footer */}
-      <section id="contact-section" className="bg-secondary py-16">
+      <section id="contact-section" className="bg-gradient-section py-20">
         <div className="container mx-auto px-4 text-center">
-          <div className="max-w-2xl mx-auto">
-            <p className="text-lg mb-4">בברכה,</p>
-            <h3 className="text-2xl font-bold text-primary mb-4">אפרת אביגד</h3>
-            <p className="text-muted-foreground mb-8">
-              מורה | מדריכת מיינדפולנס לילדים ונוער | מטפלת תודעתית<br />
-              <strong>בעלת תואר שני בחינוך מיוחד</strong>
-            </p>
-            
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <Button 
-                variant="default" 
-                size="lg"
-                onClick={() => window.open('https://wa.me/972540000000', '_blank')}
-                className="px-8 py-4"
-              >
-                יצירת קשר בווטסאפ
-              </Button>
-              <Button 
-                variant="outline" 
-                size="lg"
-                onClick={() => window.open('mailto:efrat@example.com', '_blank')}
-                className="px-8 py-4"
-              >
-                שליחת מייל
-              </Button>
+          <div className="max-w-3xl mx-auto">
+            <div className="bg-gradient-card backdrop-blur-sm rounded-3xl p-10 md:p-12 shadow-card border border-sage-light/30">
+              <p className="text-xl mb-6 text-muted-foreground">בברכה,</p>
+              <h3 className="text-3xl md:text-4xl font-bold bg-gradient-to-r from-sage-dark to-green bg-clip-text text-transparent mb-6">אפרת אביגד</h3>
+              <p className="text-lg text-muted-foreground mb-10 leading-relaxed">
+                מורה | מדריכת מיינדפולנס לילדים ונוער | מטפלת תודעתית<br />
+                <strong className="text-sage-dark">בעלת תואר שני בחינוך מיוחד</strong>
+              </p>
+              
+              <div className="flex flex-col sm:flex-row gap-6 justify-center">
+                <Button 
+                  variant="default" 
+                  size="lg"
+                  onClick={() => window.open('https://wa.me/972540000000', '_blank')}
+                  className="px-10 py-5 text-lg bg-gradient-to-r from-green to-sage hover:from-green-light hover:to-sage-dark shadow-warm hover:shadow-hero transition-all duration-300 transform hover:scale-105"
+                >
+                  יצירת קשר בווטסאפ
+                </Button>
+                <Button 
+                  variant="outline" 
+                  size="lg"
+                  onClick={() => window.open('mailto:efrat@example.com', '_blank')}
+                  className="px-10 py-5 text-lg border-2 border-sage hover:bg-sage hover:text-primary-foreground shadow-soft hover:shadow-warm transition-all duration-300 transform hover:scale-105"
+                >
+                  שליחת מייל
+                </Button>
+              </div>
             </div>
           </div>
         </div>

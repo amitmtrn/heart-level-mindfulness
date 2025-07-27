@@ -54,14 +54,23 @@ export default {
 				},
 				sage: {
 					DEFAULT: 'hsl(var(--sage))',
-					light: 'hsl(var(--sage-light))'
+					light: 'hsl(var(--sage-light))',
+					dark: 'hsl(var(--sage-dark))'
 				},
 				earth: {
 					DEFAULT: 'hsl(var(--earth))',
 					light: 'hsl(var(--earth-light))'
 				},
-				warmth: 'hsl(var(--warmth))',
-				green: 'hsl(var(--green))',
+				warmth: {
+					DEFAULT: 'hsl(var(--warmth))',
+					light: 'hsl(var(--warmth-light))'
+				},
+				green: {
+					DEFAULT: 'hsl(var(--green))',
+					light: 'hsl(var(--green-light))'
+				},
+				lavender: 'hsl(var(--lavender))',
+				cream: 'hsl(var(--cream))',
 				sidebar: {
 					DEFAULT: 'hsl(var(--sidebar-background))',
 					foreground: 'hsl(var(--sidebar-foreground))',
@@ -111,12 +120,21 @@ export default {
 				'slide-up': 'slideUp 0.5s ease-out'
 			},
 			backgroundImage: {
+				'gradient-hero': 'var(--gradient-hero)',
 				'gradient-nature': 'var(--gradient-nature)',
-				'gradient-warmth': 'var(--gradient-warmth)'
+				'gradient-warmth': 'var(--gradient-warmth)',
+				'gradient-section': 'var(--gradient-section)',
+				'gradient-card': 'var(--gradient-card)'
 			},
 			boxShadow: {
 				'soft': 'var(--shadow-soft)',
-				'warm': 'var(--shadow-warm)'
+				'warm': 'var(--shadow-warm)',
+				'card': 'var(--shadow-card)',
+				'hero': 'var(--shadow-hero)'
+			},
+			transitionProperty: {
+				'smooth': 'var(--transition-smooth)',
+				'gentle': 'var(--transition-gentle)'
 			}
 		}
 	},

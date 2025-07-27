@@ -36,21 +36,35 @@ All colors MUST be HSL.
     --input: 30 25% 90%;
     --ring: 120 25% 35%;
 
-    /* Custom mindfulness theme colors */
-    --sage: 120 20% 65%;
-    --sage-light: 120 25% 85%;
-    --earth: 30 35% 75%;
-    --earth-light: 30 40% 90%;
-    --warmth: 45 60% 85%;
-    --green: 120 50% 45%;
+    /* Enhanced mindfulness theme colors */
+    --sage: 150 25% 55%;
+    --sage-light: 150 30% 85%;
+    --sage-dark: 150 35% 35%;
+    --earth: 35 40% 70%;
+    --earth-light: 35 45% 88%;
+    --warmth: 45 65% 82%;
+    --warmth-light: 45 70% 92%;
+    --green: 140 60% 45%;
+    --green-light: 140 45% 75%;
+    --lavender: 260 25% 85%;
+    --cream: 50 40% 96%;
     
-    /* Gradients */
-    --gradient-nature: linear-gradient(135deg, hsl(var(--sage-light)), hsl(var(--earth-light)));
+    /* Beautiful gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(var(--sage-light)) 0%, hsl(var(--warmth-light)) 50%, hsl(var(--earth-light)) 100%);
+    --gradient-nature: linear-gradient(135deg, hsl(var(--green-light)), hsl(var(--sage-light)));
     --gradient-warmth: linear-gradient(180deg, hsl(var(--warmth)), hsl(var(--earth-light)));
+    --gradient-section: linear-gradient(to bottom right, hsl(var(--cream)), hsl(var(--sage-light) / 0.3));
+    --gradient-card: linear-gradient(145deg, hsl(var(--background)), hsl(var(--sage-light) / 0.1));
     
-    /* Shadows */
-    --shadow-soft: 0 4px 20px hsl(var(--sage) / 0.1);
-    --shadow-warm: 0 8px 30px hsl(var(--earth) / 0.15);
+    /* Elegant shadows */
+    --shadow-soft: 0 4px 20px hsl(var(--sage) / 0.12);
+    --shadow-warm: 0 8px 30px hsl(var(--earth) / 0.18);
+    --shadow-card: 0 10px 40px hsl(var(--sage-dark) / 0.08);
+    --shadow-hero: 0 20px 60px hsl(var(--sage) / 0.15);
+    
+    /* Smooth transitions */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-gentle: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 
     --radius: 0.5rem;
 
