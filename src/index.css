@@ -36,25 +36,31 @@ All colors MUST be HSL.
     --input: 30 25% 90%;
     --ring: 120 25% 35%;
 
-    /* Enhanced mindfulness theme colors */
+    /* Enhanced mindfulness theme colors - parent-appealing palette */
     --sage: 150 25% 55%;
     --sage-light: 150 30% 85%;
     --sage-dark: 150 35% 35%;
     --earth: 35 40% 70%;
     --earth-light: 35 45% 88%;
-    --warmth: 45 65% 82%;
-    --warmth-light: 45 70% 92%;
-    --green: 140 60% 45%;
-    --green-light: 140 45% 75%;
+    --warmth: 30 35% 85%;
+    --warmth-light: 30 40% 92%;
+    --green: 140 50% 50%;
+    --green-light: 140 40% 70%;
     --lavender: 260 25% 85%;
     --cream: 50 40% 96%;
+    --trust-blue: 200 45% 65%;
+    --trust-blue-light: 200 50% 85%;
+    --calm-pink: 340 25% 88%;
+    --soft-yellow: 50 60% 88%;
     
-    /* Beautiful gradients */
-    --gradient-hero: linear-gradient(135deg, hsl(var(--sage-light)) 0%, hsl(var(--warmth-light)) 50%, hsl(var(--earth-light)) 100%);
+    /* Beautiful gradients designed for parent appeal */
+    --gradient-hero: linear-gradient(135deg, hsl(var(--sage-light)) 0%, hsl(var(--trust-blue-light)) 30%, hsl(var(--warmth-light)) 70%, hsl(var(--cream)) 100%);
     --gradient-nature: linear-gradient(135deg, hsl(var(--green-light)), hsl(var(--sage-light)));
-    --gradient-warmth: linear-gradient(180deg, hsl(var(--warmth)), hsl(var(--earth-light)));
+    --gradient-warmth: linear-gradient(180deg, hsl(var(--warmth-light)), hsl(var(--calm-pink)));
     --gradient-section: linear-gradient(to bottom right, hsl(var(--cream)), hsl(var(--sage-light) / 0.3));
-    --gradient-card: linear-gradient(145deg, hsl(var(--background)), hsl(var(--sage-light) / 0.1));
+    --gradient-card: linear-gradient(145deg, hsl(var(--background)), hsl(var(--sage-light) / 0.15));
+    --gradient-trust: linear-gradient(135deg, hsl(var(--trust-blue-light)), hsl(var(--sage-light)));
+    --gradient-benefits: linear-gradient(180deg, hsl(var(--soft-yellow)), hsl(var(--warmth-light)));
     
     /* Elegant shadows */
     --shadow-soft: 0 4px 20px hsl(var(--sage) / 0.12);

@@ -71,6 +71,16 @@ export default {
 				},
 				lavender: 'hsl(var(--lavender))',
 				cream: 'hsl(var(--cream))',
+				trust: {
+					blue: 'hsl(var(--trust-blue))',
+					'blue-light': 'hsl(var(--trust-blue-light))'
+				},
+				calm: {
+					pink: 'hsl(var(--calm-pink))'
+				},
+				soft: {
+					yellow: 'hsl(var(--soft-yellow))'
+				},
 				sidebar: {
 					DEFAULT: 'hsl(var(--sidebar-background))',
 					foreground: 'hsl(var(--sidebar-foreground))',
@@ -124,7 +134,9 @@ export default {
 				'gradient-nature': 'var(--gradient-nature)',
 				'gradient-warmth': 'var(--gradient-warmth)',
 				'gradient-section': 'var(--gradient-section)',
-				'gradient-card': 'var(--gradient-card)'
+				'gradient-card': 'var(--gradient-card)',
+				'gradient-trust': 'var(--gradient-trust)',
+				'gradient-benefits': 'var(--gradient-benefits)'
 			},
 			boxShadow: {
 				'soft': 'var(--shadow-soft)',
