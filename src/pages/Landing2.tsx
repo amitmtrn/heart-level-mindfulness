@@ -99,7 +99,7 @@ const Landing2 = () => {
                 <div 
                   className="h-80 md:h-full bg-cover bg-center relative"
                   style={{
-                    backgroundImage: "url('/lovable-uploads/7296960b-6ec4-4f5a-bec6-2fc073faa85a.png')"
+                    backgroundImage: "url('/lovable-uploads/f55463a4-222d-47e3-8c6f-62e27e66b174.png')"
                   }}
                   role="img"
                   aria-label="אפרת אביגד - מדריכת מיינדפולנס"
