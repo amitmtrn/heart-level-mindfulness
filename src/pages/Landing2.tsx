@@ -99,7 +99,7 @@ const Landing2 = () => {
                 <div 
                   className="h-80 md:h-full bg-cover bg-center relative"
                   style={{
-                    backgroundImage: "url('https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=professional warm female teacher mindfulness instructor smiling confident gentle children education')"
+                    backgroundImage: "url('/lovable-uploads/7296960b-6ec4-4f5a-bec6-2fc073faa85a.png')"
                   }}
                   role="img"
                   aria-label="אפרת אביגד - מדריכת מיינדפולנס"
