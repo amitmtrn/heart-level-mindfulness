@@ -211,8 +211,8 @@ const Landing3 = () => {
                 <CardContent className="p-6 md:p-8">
                   <h3 className="text-2xl font-bold text-sage-dark mb-4">לפרטים, שיחה ותיאום:</h3>
                   <div className="flex flex-col md:flex-row gap-3 md:gap-6 items-start md:items-center">
-                    <a href="tel:0500000000" className="text-trust-blue hover:underline">[מספר טלפון]</a>
-                    <a href="mailto:your@email.com" className="text-trust-blue hover:underline">[מייל שלך]</a>
+                    <a href="tel:0547361161" className="text-trust-blue hover:underline">054-7361161</a>
+                    <a href="mailto:efratep@gmail.com" className="text-trust-blue hover:underline">efratep@gmail.com</a>
                     <Button asChild variant="secondary" className="mt-2 md:mt-0">
                       <a href="/contact">אפשר גם להשאיר הודעה – ואחזור בשמחה</a>
                     </Button>
