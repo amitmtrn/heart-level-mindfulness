@@ -58,7 +58,7 @@ const Landing3 = () => {
 
       <main>
         {/* Hero */}
-        <header className="relative py-20 md:py-28 bg-gradient-nature text-center px-4 overflow-hidden">
+        <header className="relative py-20 md:py-28 bg-gradient-nature text-right px-4 overflow-hidden">
           <div
             className="absolute inset-0 bg-cover bg-center opacity-30"
             style={{ backgroundImage: "url('https://mtsykipljmffwqikddle.supabase.co/storage/v1/object/public/generated-images/aa54b909-6c65-4d77-a33b-cd1dcd983010.jpg')" }}
@@ -66,7 +66,7 @@ const Landing3 = () => {
             aria-label="סדנת מיינדפולנס בארגון - תמונת רקע"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-background/40 to-transparent" />
-          <div className="relative z-10 max-w-4xl mx-auto">
+          <div className="relative z-10 max-w-5xl mx-auto">
             <Badge className="mb-5 bg-trust-blue-light text-trust-blue border-0">לאירגונים • צוותים • מנהלים • HR</Badge>
             <h1 className="text-4xl md:text-6xl font-extrabold mb-4 text-sage-dark">
               פותחים את השנה עם נשימה וחיבור
@@ -74,7 +74,7 @@ const Landing3 = () => {
             <p className="text-xl md:text-2xl text-muted-foreground">
               סדנאות מיינדפולנס בגובה הלב – לצוותים, מנהלים ו-HR
             </p>
-            <div className="mt-8 flex gap-4 justify-center">
+            <div className="mt-8 flex gap-4 justify-end">
               <Button size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90" onClick={scrollToContact}>
                 דברו איתי
               </Button>
@@ -87,7 +87,7 @@ const Landing3 = () => {
 
         {/* Intro */}
         <section className="py-12 md:py-16 px-4">
-          <div className="max-w-4xl mx-auto text-right space-y-4">
+          <div className="max-w-5xl mx-auto text-right space-y-4">
             <p className="text-lg leading-relaxed">
               שלום,
               <br />
@@ -160,7 +160,7 @@ const Landing3 = () => {
         {/* Activity space */}
         <section className="py-14 bg-gradient-to-l from-sage-light/10 to-warmth-light/10">
           <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto text-right space-y-4">
+            <div className="max-w-5xl mx-auto text-right space-y-4">
               <h2 className="text-3xl md:text-4xl font-bold text-sage-dark">מרחב הפעילות</h2>
               <p className="text-lg leading-relaxed">
                 אין צורך בציוד מיוחד – רק חדר שקט או חלל רגוע שבו אפשר לעצור לרגע. מה שחשוב באמת – זה שיהיה מרחב שמאפשר להרגיש, להתחבר, ולהיות.
@@ -180,7 +180,7 @@ const Landing3 = () => {
         {/* Offer */}
         <section className="py-14">
           <div className="container mx-auto px-4">
-            <div className="max-w-4xl mx-auto text-center">
+            <div className="max-w-5xl mx-auto text-right">
               
               <h2 className="text-3xl md:text-4xl font-bold text-sage-dark mb-3">הצעה מיוחדת לתחילת השנה:</h2>
               <Card className="bg-gradient-card backdrop-blur-sm border border-sage-light/40 inline-block">
@@ -203,7 +203,7 @@ const Landing3 = () => {
             aria-label="תמונת רקע עדינה לסקשן יצירת קשר"
           />
           <div className="relative container mx-auto px-4">
-            <div className="max-w-4xl mx-auto text-right space-y-6">
+            <div className="max-w-5xl mx-auto text-right space-y-6">
               <p className="text-lg leading-relaxed">
                 שנה חדשה זו הזדמנות לעצור לרגע, להקשיב פנימה – ולבחור איך רוצים להרגיש. לפעמים כל מה שצריך זו נשימה אחת שמביאה איתה שינוי שלם.
               </p>
