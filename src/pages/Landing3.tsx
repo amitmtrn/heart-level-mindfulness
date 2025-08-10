@@ -211,7 +211,7 @@ const Landing3 = () => {
                 <CardContent className="p-6 md:p-8">
 <h3 className="text-2xl font-bold text-sage-dark mb-4">לפרטים, שיחה ותיאום:</h3>
 <div className="space-y-4">
-  <div className="grid gap-3 md:grid-cols-3">
+  <div className="grid gap-3">
     <div className="flex items-center justify-between md:justify-start gap-3 rounded-xl border border-sage-light/40 bg-background/60 px-4 py-3">
       <Badge className="bg-trust-blue-light text-trust-blue">טלפון</Badge>
       <a
