@@ -209,15 +209,36 @@ const Landing3 = () => {
               </p>
               <Card className="bg-gradient-card backdrop-blur-sm">
                 <CardContent className="p-6 md:p-8">
-                  <h3 className="text-2xl font-bold text-sage-dark mb-4">לפרטים, שיחה ותיאום:</h3>
-                  <div className="flex flex-col md:flex-row gap-3 md:gap-6 items-start md:items-center">
-                    <a href="tel:0547361161" className="text-trust-blue hover:underline">054-7361161</a>
-                    <a href="mailto:efratep@gmail.com" className="text-trust-blue hover:underline">efratep@gmail.com</a>
-                    <Button asChild variant="secondary" className="mt-2 md:mt-0">
-                      <a href="/contact">אפשר גם להשאיר הודעה – ואחזור בשמחה</a>
-                    </Button>
-                  </div>
-                  <p className="mt-6">בברכה חמה,<br/>אפרת אביגד</p>
+<h3 className="text-2xl font-bold text-sage-dark mb-4">לפרטים, שיחה ותיאום:</h3>
+<div className="space-y-4">
+  <div className="grid gap-3 md:grid-cols-3">
+    <div className="flex items-center justify-between md:justify-start gap-3 rounded-xl border border-sage-light/40 bg-background/60 px-4 py-3">
+      <Badge className="bg-trust-blue-light text-trust-blue">טלפון</Badge>
+      <a
+        href="tel:0547361161"
+        aria-label="התקשרו ל-054-7361161"
+        className="font-medium text-trust-blue hover:underline"
+      >
+        054-7361161
+      </a>
+    </div>
+    <div className="flex items-center justify-between md:justify-start gap-3 rounded-xl border border-sage-light/40 bg-background/60 px-4 py-3">
+      <Badge className="bg-trust-blue-light text-trust-blue">מייל</Badge>
+      <a
+        href="mailto:efratep@gmail.com"
+        aria-label="שלחו מייל ל-efratep@gmail.com"
+        className="font-medium text-trust-blue hover:underline break-all"
+      >
+        efratep@gmail.com
+      </a>
+    </div>
+    <Button asChild variant="secondary" className="w-full">
+      <a href="/contact">אפשר גם להשאיר הודעה – ואחזור בשמחה</a>
+    </Button>
+  </div>
+  <p className="text-muted-foreground">זמינה לשיחה קצרה, להתאמה לצורכי הצוות והארגון.</p>
+</div>
+<p className="mt-6 text-sm text-muted-foreground">בברכה חמה,<br/>אפרת אביגד</p>
                 </CardContent>
               </Card>
             </div>
