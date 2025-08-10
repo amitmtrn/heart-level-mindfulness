@@ -61,6 +61,13 @@ const Landing3 = () => {
       <main>
         {/* Hero */}
         <header className="relative py-20 md:py-28 bg-gradient-nature text-center px-4 overflow-hidden">
+          <div
+            className="absolute inset-0 bg-cover bg-center opacity-30"
+            style={{ backgroundImage: "url('https://mtsykipljmffwqikddle.supabase.co/storage/v1/object/public/generated-images/aa54b909-6c65-4d77-a33b-cd1dcd983010.jpg')" }}
+            role="img"
+            aria-label="סדנת מיינדפולנס בארגון - תמונת רקע"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-background/40 to-transparent" />
           <div className="relative z-10 max-w-4xl mx-auto">
             <Badge className="mb-5 bg-trust-blue-light text-trust-blue border-0">לאירגונים • צוותים • מנהלים • HR</Badge>
             <h1 className="text-4xl md:text-6xl font-extrabold mb-4 text-sage-dark">
@@ -145,6 +152,14 @@ const Landing3 = () => {
               <p className="text-lg leading-relaxed">
                 אין צורך בציוד מיוחד – רק חדר שקט או חלל רגוע שבו אפשר לעצור לרגע. מה שחשוב באמת – זה שיהיה מרחב שמאפשר להרגיש, להתחבר, ולהיות.
               </p>
+              <div
+                className="mt-6 h-64 md:h-80 rounded-2xl bg-cover bg-center shadow-soft relative"
+                style={{ backgroundImage: "url('https://mtsykipljmffwqikddle.supabase.co/storage/v1/object/public/generated-images/783ccca6-3039-4b7d-a250-0e676d21df27.jpg')" }}
+                role="img"
+                aria-label="מרחב פעילות שקט לרווחת העובדים"
+              >
+                <div className="absolute inset-0 bg-gradient-to-t from-background/30 to-transparent" />
+              </div>
             </div>
           </div>
         </section>
@@ -167,8 +182,14 @@ const Landing3 = () => {
         </section>
 
         {/* Closing + Contact */}
-        <section className="py-14 bg-gradient-to-r from-trust-blue-light/10 to-calm-pink/10" id="contact-enter">
-          <div className="container mx-auto px-4">
+        <section className="relative py-14 bg-gradient-to-r from-trust-blue-light/10 to-calm-pink/10" id="contact-enter">
+          <div
+            className="absolute inset-0 bg-cover bg-center opacity-20"
+            style={{ backgroundImage: "url('https://mtsykipljmffwqikddle.supabase.co/storage/v1/object/public/generated-images/1df83d74-effc-4660-9805-d33df401946a.jpg')" }}
+            role="img"
+            aria-label="תמונת רקע עדינה לסקשן יצירת קשר"
+          />
+          <div className="relative container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-right space-y-6">
               <p className="text-lg leading-relaxed">
                 שנה חדשה זו הזדמנות לעצור לרגע, להקשיב פנימה – ולבחור איך רוצים להרגיש. לפעמים כל מה שצריך זו נשימה אחת שמביאה איתה שינוי שלם.
