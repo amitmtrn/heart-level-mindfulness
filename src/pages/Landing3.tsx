@@ -101,7 +101,7 @@ const Landing3 = () => {
         <section className="py-14 bg-gradient-to-r from-sage-light/10 to-trust-blue-light/10">
           <div className="container mx-auto px-4">
             <div className="max-w-5xl mx-auto">
-              <h2 className="text-3xl md:text-4xl font-bold text-sage-dark mb-6">❁ מה אני מציעה?</h2>
+              <h2 className="text-3xl md:text-4xl font-bold text-sage-dark mb-6">מה אני מציעה?</h2>
               <Card className="bg-gradient-card backdrop-blur-sm border border-sage-light/40">
                 <CardContent className="p-6 md:p-8 text-right space-y-4">
                   <p className="text-lg leading-relaxed">
@@ -161,7 +161,7 @@ const Landing3 = () => {
         <section className="py-14 bg-gradient-to-l from-sage-light/10 to-warmth-light/10">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-right space-y-4">
-              <h2 className="text-3xl md:text-4xl font-bold text-sage-dark">❇ מרחב הפעילות</h2>
+              <h2 className="text-3xl md:text-4xl font-bold text-sage-dark">מרחב הפעילות</h2>
               <p className="text-lg leading-relaxed">
                 אין צורך בציוד מיוחד – רק חדר שקט או חלל רגוע שבו אפשר לעצור לרגע. מה שחשוב באמת – זה שיהיה מרחב שמאפשר להרגיש, להתחבר, ולהיות.
               </p>
