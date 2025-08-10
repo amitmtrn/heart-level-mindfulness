@@ -69,7 +69,7 @@ const Landing3 = () => {
           <div className="relative z-10 max-w-4xl mx-auto">
             <Badge className="mb-5 bg-trust-blue-light text-trust-blue border-0">לאירגונים • צוותים • מנהלים • HR</Badge>
             <h1 className="text-4xl md:text-6xl font-extrabold mb-4 text-sage-dark">
-              ❈ פותחים את השנה עם נשימה וחיבור
+              פותחים את השנה עם נשימה וחיבור
             </h1>
             <p className="text-xl md:text-2xl text-muted-foreground">
               סדנאות מיינדפולנס בגובה הלב – לצוותים, מנהלים ו-HR
@@ -131,7 +131,7 @@ const Landing3 = () => {
         <section className="py-14">
           <div className="container mx-auto px-4">
             <div className="max-w-5xl mx-auto">
-              <h2 className="text-3xl md:text-4xl font-bold text-sage-dark mb-6">❃ מה קורה בכל סדנה?</h2>
+              <h2 className="text-3xl md:text-4xl font-bold text-sage-dark mb-6">מה קורה בכל סדנה?</h2>
               <div
                 className="mb-6 h-48 md:h-56 rounded-2xl bg-cover bg-center shadow-soft relative"
                 style={{ backgroundImage: "url('https://mtsykipljmffwqikddle.supabase.co/storage/v1/object/public/generated-images/58cc41fb-064e-4b9f-89ba-d5489348aec7.jpg')" }}
@@ -142,11 +142,11 @@ const Landing3 = () => {
               </div>
               <div className="grid md:grid-cols-2 gap-6">
                 {[
-                  "✧ תרגולי נשימה שמרגיעים וממקדים",
-                  "✧ כלים פשוטים וישימים להתמודדות עם עומס ומעברים",
-                  "✧ דמיון מודרך ומדיטציה להטענת אנרגיה ובהירות",
-                  "✧ תרגול תקשורת מקרבת, הקשבה וחיזוק תחושת הביחד",
-                  "✧ חוויה שמייצרת גיבוש – דרך נוכחות, הקשבה והלב",
+                  "תרגולי נשימה שמרגיעים וממקדים",
+                  "כלים פשוטים וישימים להתמודדות עם עומס ומעברים",
+                  "דמיון מודרך ומדיטציה להטענת אנרגיה ובהירות",
+                  "תרגול תקשורת מקרבת, הקשבה וחיזוק תחושת הביחד",
+                  "חוויה שמייצרת גיבוש – דרך נוכחות, הקשבה והלב",
                 ].map((text) => (
                   <div key={text} className="bg-gradient-card rounded-xl p-4 border border-border">
                     <p className="leading-relaxed">{text}</p>
@@ -182,11 +182,11 @@ const Landing3 = () => {
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
               
-              <h2 className="text-3xl md:text-4xl font-bold text-sage-dark mb-3">❖ הצעה מיוחדת לתחילת השנה:</h2>
+              <h2 className="text-3xl md:text-4xl font-bold text-sage-dark mb-3">הצעה מיוחדת לתחילת השנה:</h2>
               <Card className="bg-gradient-card backdrop-blur-sm border border-sage-light/40 inline-block">
                 <CardContent className="p-6 md:p-8">
                   <Badge className="bg-green-light text-green mb-3">הטבה</Badge>
-                  <p className="text-xl font-semibold">☙ סדנת התנסות ראשונה – בעלות סמלית בלבד</p>
+                  <p className="text-xl font-semibold">סדנת התנסות ראשונה – בעלות סמלית בלבד</p>
                 </CardContent>
               </Card>
               
@@ -209,7 +209,7 @@ const Landing3 = () => {
               </p>
               <Card className="bg-gradient-card backdrop-blur-sm">
                 <CardContent className="p-6 md:p-8">
-                  <h3 className="text-2xl font-bold text-sage-dark mb-4">📩 לפרטים, שיחה ותיאום:</h3>
+                  <h3 className="text-2xl font-bold text-sage-dark mb-4">לפרטים, שיחה ותיאום:</h3>
                   <div className="flex flex-col md:flex-row gap-3 md:gap-6 items-start md:items-center">
                     <a href="tel:0500000000" className="text-trust-blue hover:underline">[מספר טלפון]</a>
                     <a href="mailto:your@email.com" className="text-trust-blue hover:underline">[מייל שלך]</a>
