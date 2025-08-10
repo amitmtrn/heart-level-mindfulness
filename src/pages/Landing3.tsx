@@ -3,8 +3,6 @@ import Navigation from "@/components/Navigation";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { CheckCircle, Phone, Mail } from "lucide-react";
-
 const Landing3 = () => {
   // Basic SEO without extra deps
   useEffect(() => {
@@ -115,6 +113,14 @@ const Landing3 = () => {
                     מעבר למפגשים חד-פעמיים, אני מציעה גם סדרות סדנאות תהליכיות, שבהן נבנה יחד תהליך מתמשך של חיזוק מיקוד,
                     וויסות רגשי, תקשורת מקרבת ונוכחות – שמוטמעים בהדרגה בתרבות הארגונית.
                   </p>
+                  <div
+                    className="mt-6 h-56 md:h-64 rounded-2xl bg-cover bg-center shadow-soft relative"
+                    style={{ backgroundImage: "url('https://mtsykipljmffwqikddle.supabase.co/storage/v1/object/public/generated-images/13a4e58f-110b-4d12-a79e-1bdbb3899ebc.jpg')" }}
+                    role="img"
+                    aria-label="סדנת מיינדפולנס צוותית בחברה - המחשה חזותית"
+                  >
+                    <div className="absolute inset-0 bg-gradient-to-t from-background/40 to-transparent" />
+                  </div>
                 </CardContent>
               </Card>
             </div>
@@ -126,6 +132,14 @@ const Landing3 = () => {
           <div className="container mx-auto px-4">
             <div className="max-w-5xl mx-auto">
               <h2 className="text-3xl md:text-4xl font-bold text-sage-dark mb-6">❃ מה קורה בכל סדנה?</h2>
+              <div
+                className="mb-6 h-48 md:h-56 rounded-2xl bg-cover bg-center shadow-soft relative"
+                style={{ backgroundImage: "url('https://mtsykipljmffwqikddle.supabase.co/storage/v1/object/public/generated-images/58cc41fb-064e-4b9f-89ba-d5489348aec7.jpg')" }}
+                role="img"
+                aria-label="תמונת המחשה לפעילויות בסדנה"
+              >
+                <div className="absolute inset-0 bg-gradient-to-t from-background/30 to-transparent" />
+              </div>
               <div className="grid md:grid-cols-2 gap-6">
                 {[
                   "✧ תרגולי נשימה שמרגיעים וממקדים",
@@ -134,8 +148,7 @@ const Landing3 = () => {
                   "✧ תרגול תקשורת מקרבת, הקשבה וחיזוק תחושת הביחד",
                   "✧ חוויה שמייצרת גיבוש – דרך נוכחות, הקשבה והלב",
                 ].map((text) => (
-                  <div key={text} className="flex items-start gap-3 bg-gradient-card rounded-xl p-4 border border-border">
-                    <CheckCircle className="w-5 h-5 text-green mt-1" />
+                  <div key={text} className="bg-gradient-card rounded-xl p-4 border border-border">
                     <p className="leading-relaxed">{text}</p>
                   </div>
                 ))}
@@ -168,7 +181,7 @@ const Landing3 = () => {
         <section className="py-14">
           <div className="container mx-auto px-4">
             <div className="max-w-4xl mx-auto text-center">
-              <div className="text-muted-foreground mb-4">⸻</div>
+              
               <h2 className="text-3xl md:text-4xl font-bold text-sage-dark mb-3">❖ הצעה מיוחדת לתחילת השנה:</h2>
               <Card className="bg-gradient-card backdrop-blur-sm border border-sage-light/40 inline-block">
                 <CardContent className="p-6 md:p-8">
@@ -176,7 +189,7 @@ const Landing3 = () => {
                   <p className="text-xl font-semibold">☙ סדנת התנסות ראשונה – בעלות סמלית בלבד</p>
                 </CardContent>
               </Card>
-              <div className="text-muted-foreground mt-6">⸻</div>
+              
             </div>
           </div>
         </section>
@@ -198,14 +211,8 @@ const Landing3 = () => {
                 <CardContent className="p-6 md:p-8">
                   <h3 className="text-2xl font-bold text-sage-dark mb-4">📩 לפרטים, שיחה ותיאום:</h3>
                   <div className="flex flex-col md:flex-row gap-3 md:gap-6 items-start md:items-center">
-                    <a href="tel:0500000000" className="flex items-center gap-2 text-trust-blue hover:underline">
-                      <Phone className="w-4 h-4" />
-                      <span>[מספר טלפון]</span>
-                    </a>
-                    <a href="mailto:your@email.com" className="flex items-center gap-2 text-trust-blue hover:underline">
-                      <Mail className="w-4 h-4" />
-                      <span>[מייל שלך]</span>
-                    </a>
+                    <a href="tel:0500000000" className="text-trust-blue hover:underline">[מספר טלפון]</a>
+                    <a href="mailto:your@email.com" className="text-trust-blue hover:underline">[מייל שלך]</a>
                     <Button asChild variant="secondary" className="mt-2 md:mt-0">
                       <a href="/contact">אפשר גם להשאיר הודעה – ואחזור בשמחה</a>
                     </Button>
