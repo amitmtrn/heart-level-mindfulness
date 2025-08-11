@@ -246,6 +246,32 @@ const Landing4 = () => {
                   {" "}
                   או באתר המתנ״ס
                 </p>
+                <div className="mt-6 flex items-center gap-6 flex-wrap" aria-label="לוגואים של המתנ״ס">
+                  <img
+                    src="/lovable-uploads/c9a8215c-95de-4197-92cd-52f175e6166f.png"
+                    alt="לוגו מרכז קהילתי בית דגן"
+                    title="מרכז קהילתי בית דגן"
+                    loading="lazy"
+                    decoding="async"
+                    className="h-10 md:h-12 w-auto object-contain"
+                  />
+                  <img
+                    src="/lovable-uploads/bd15ac2c-7a3a-4c91-9142-c86ccc83d122.png"
+                    alt="לוגו החברה למתנ״סים"
+                    title="החברה למתנ״סים"
+                    loading="lazy"
+                    decoding="async"
+                    className="h-10 md:h-12 w-auto object-contain"
+                  />
+                  <img
+                    src="/lovable-uploads/c36c8803-94ab-4785-8335-d7f3f348376d.png"
+                    alt="סמל מועצה בית דגן"
+                    title="בית דגן"
+                    loading="lazy"
+                    decoding="async"
+                    className="h-10 md:h-12 w-auto object-contain"
+                  />
+                </div>
               </div>
             </section>
 
