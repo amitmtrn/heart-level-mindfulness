@@ -10,6 +10,7 @@ import Contact from "./pages/Contact";
 
 import Landing2 from "./pages/Landing2";
 import Landing3 from "./pages/Landing3";
+import Landing4 from "./pages/Landing4";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -27,7 +28,7 @@ const App = () => (
           <Route path="/contact" element={<Contact />} />
           <Route path="/landing-2" element={<Landing2 />} />
           <Route path="/landing-3" element={<Landing3 />} />
-          
+          <Route path="/landing-4" element={<Landing4 />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>

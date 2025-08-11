@@ -11,6 +11,7 @@ const Navigation = () => {
     { name: "בית", path: "/" },
     { name: "אודותיי", path: "/about" },
     { name: "השירותים שלי", path: "/services" },
+    { name: "הורים וילדים", path: "/landing-4" },
     { name: "צור קשר", path: "/contact" },
   ];
 
