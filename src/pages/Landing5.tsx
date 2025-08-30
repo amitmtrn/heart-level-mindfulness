@@ -47,7 +47,7 @@ const Landing5 = () => {
         // Activities images
         const activityPrompts = [
           "Group of parents with babies in mindfulness circle, sitting on soft mats, gentle natural lighting, community center setting, warm atmosphere, diverse families, breathing exercise demonstration, soft pastel color scheme, candid lifestyle photography, ultra high quality",
-          "Close-up of parent and baby doing gentle movement together, baby massage or gentle stretching, soft natural lighting, peaceful home environment, bonding moment, warm skin tones, macro lens style, intimate composition, ultra high quality",
+          "Parent and baby practicing gentle yoga poses together on soft mat, peaceful studio environment, natural morning light streaming through windows, bonding through movement, serene expressions, warm earth tones, lifestyle photography, intimate moment, ultra high quality",
           "Parents writing in journals while babies play nearby, mindful reflection time, cozy workshop space with natural lighting, wooden floors, plants, calm atmosphere, documentary style photography, warm color palette, ultra high quality"
         ];
 
