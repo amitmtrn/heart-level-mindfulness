@@ -16,7 +16,7 @@ const Landing2 = () => {
         <div 
           className="absolute inset-0 opacity-20 bg-cover bg-center"
           style={{
-            backgroundImage: "url('https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=modern peaceful children mindfulness meditation bright colorful engaging environment')"
+            backgroundImage: "url('/images/l2-hero.jpg')"
           }}
           role="img"
           aria-label="רקע מודרני"
@@ -193,7 +193,7 @@ const Landing2 = () => {
               <div 
                 className="rounded-3xl overflow-hidden h-96 bg-cover bg-center shadow-hero relative group"
                 style={{
-                  backgroundImage: "url('https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=child meditating peacefully calm serene nature environment breathing mindfulness')"
+                  backgroundImage: "url('/images/l2-child-meditating.jpg')"
                 }}
                 role="img"
                 aria-label="ילד במדיטציה שלווה"
@@ -273,7 +273,7 @@ const Landing2 = () => {
                 <div 
                   className="h-48 rounded-2xl bg-cover bg-center shadow-soft relative group overflow-hidden"
                   style={{
-                    backgroundImage: "url('https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=children breathing exercises meditation peaceful calm nature')"
+                    backgroundImage: "url('/images/l2-children-breathing.jpg')"
                   }}
                   role="img"
                   aria-label="תרגולי נשימה"
@@ -287,7 +287,7 @@ const Landing2 = () => {
                 <div 
                   className="h-48 rounded-2xl bg-cover bg-center shadow-soft relative group overflow-hidden"
                   style={{
-                    backgroundImage: "url('https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=children art creative expression drawing mindful art therapy')"
+                    backgroundImage: "url('/images/l2-children-art.jpg')"
                   }}
                   role="img"
                   aria-label="יצירה רגשית"
@@ -303,7 +303,7 @@ const Landing2 = () => {
                 <div 
                   className="h-48 rounded-2xl bg-cover bg-center shadow-soft relative group overflow-hidden"
                   style={{
-                    backgroundImage: "url('https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=children mindful movement yoga poses gentle exercises focus')"
+                    backgroundImage: "url('/images/l2-children-movement.jpg')"
                   }}
                   role="img"
                   aria-label="תנועה מודעת"
@@ -317,7 +317,7 @@ const Landing2 = () => {
                 <div 
                   className="h-48 rounded-2xl bg-cover bg-center shadow-soft relative group overflow-hidden"
                   style={{
-                    backgroundImage: "url('https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=children group discussion emotional conversation circle feelings')"
+                    backgroundImage: "url('/images/l2-children-feelings.jpg')"
                   }}
                   role="img"
                   aria-label="שיח רגשי"
@@ -333,7 +333,7 @@ const Landing2 = () => {
                 <div 
                   className="h-48 rounded-2xl bg-cover bg-center shadow-soft relative group overflow-hidden"
                   style={{
-                    backgroundImage: "url('https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=child imagination guided meditation dreamy peaceful visualization')"
+                    backgroundImage: "url('/images/l2-child-imagination.jpg')"
                   }}
                   role="img"
                   aria-label="דמיון מודרך"
@@ -347,7 +347,7 @@ const Landing2 = () => {
                 <div 
                   className="h-48 rounded-2xl bg-cover bg-center shadow-soft relative group overflow-hidden"
                   style={{
-                    backgroundImage: "url('https://generate.plaiceholder.com?token=pk_live_1753635570043_glyaj4rz2uw&prompt=children focused attention mindful listening concentration exercises')"
+                    backgroundImage: "url('/images/l2-children-attention.jpg')"
                   }}
                   role="img"
                   aria-label="משחקי קשב"

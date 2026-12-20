@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo } from "react";
 import Navigation from "@/components/Navigation";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -6,70 +6,15 @@ import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
 
 const Landing5 = () => {
-  // Image generation state
-  const [heroImage, setHeroImage] = useState<string>("");
-  const [introImage, setIntroImage] = useState<string>("");
-  const [activitiesImages, setActivitiesImages] = useState<string[]>([]);
-  const [environmentImage, setEnvironmentImage] = useState<string>("");
-
-  // Image generation service
-  const generateImage = async (prompt: string, tags: string): Promise<string> => {
-    try {
-      const encodedPrompt = encodeURIComponent(prompt);
-      const encodedTags = encodeURIComponent(tags);
-      const url = `https://mtsykipljmffwqikddle.supabase.co/functions/v1/generate-image?token=tok_d1a0ca9975d14ece9efc438de28a495e1754825605&tags=${encodedTags}&trans=0&target=json&prompt=${encodedPrompt}`;
-      
-      const response = await fetch(url);
-      const data = await response.json();
-      
-      // Extract imageUrl from response
-      return data.imageUrl || data.imageURL || data.url || "";
-    } catch (error) {
-      console.error("Image generation failed:", error);
-      return "";
-    }
-  };
-
-  // Generate images on component mount
-  useEffect(() => {
-    const generateAllImages = async () => {
-      try {
-        // Hero image - peaceful parent with baby
-        const heroPrompt = "Warm intimate moment between parent and sleeping baby, soft natural lighting from window, cozy nursery setting, gentle pastel tones, peaceful atmosphere, cinematic composition, shallow depth of field, maternal bonding, serene mood, soft textures, ultra high quality";
-        const heroResult = await generateImage(heroPrompt, "landing5,hero,parent-baby");
-        setHeroImage(heroResult);
-
-        // Intro section image - mindful parenting
-        const introPrompt = "Parent practicing mindful breathing while holding baby, serene indoor environment, warm golden hour lighting, soft focus background, comfortable seating area, plants and natural elements, calming color palette with warm yellows and soft greens, professional photography style, ultra high quality";
-        const introResult = await generateImage(introPrompt, "landing5,intro,mindfulness");
-        setIntroImage(introResult);
-
-        // Activities images
-        const activityPrompts = [
-          "Group of parents with babies in mindfulness circle, sitting on soft mats, gentle natural lighting, community center setting, warm atmosphere, diverse families, breathing exercise demonstration, soft pastel color scheme, candid lifestyle photography, ultra high quality",
-          "Parent and baby practicing gentle yoga poses together on soft mat, peaceful studio environment, natural morning light streaming through windows, bonding through movement, serene expressions, warm earth tones, lifestyle photography, intimate moment, ultra high quality",
-          "Parents writing in journals while babies play nearby, mindful reflection time, cozy workshop space with natural lighting, wooden floors, plants, calm atmosphere, documentary style photography, warm color palette, ultra high quality"
-        ];
-
-        const activityResults = await Promise.all(
-          activityPrompts.map((prompt, index) => 
-            generateImage(prompt, `landing5,activities,workshop-${index + 1}`)
-          )
-        );
-        setActivitiesImages(activityResults);
-
-        // Environment image - workshop space
-        const environmentPrompt = "Peaceful workshop room setup for parent-baby mindfulness class, soft mats arranged in circle, natural lighting from large windows, plants and calming decor, warm wood floors, comfortable seating areas, serene atmosphere, interior design photography, warm neutral color palette, ultra high quality";
-        const environmentResult = await generateImage(environmentPrompt, "landing5,environment,workshop-space");
-        setEnvironmentImage(environmentResult);
-
-      } catch (error) {
-        console.error("Failed to generate images:", error);
-      }
-    };
-
-    generateAllImages();
-  }, []);
+  // Static local images
+  const heroImage = "/images/l5-hero.jpg";
+  const introImage = "/images/l5-intro.jpg";
+  const activitiesImages = [
+    "/images/l5-activity-1.jpg",
+    "/images/l5-activity-2.jpg",
+    "/images/l5-activity-3.jpg",
+  ];
+  const environmentImage = "/images/l5-environment.jpg";
 
   // Basic SEO
   useEffect(() => {
@@ -123,14 +68,12 @@ const Landing5 = () => {
       <main>
         {/* Hero */}
         <header className="relative py-20 md:py-28 bg-gradient-to-br from-warmth-light/30 via-soft-yellow/20 to-calm-pink/30 text-right px-4 overflow-hidden">
-          {heroImage && (
-            <div
-              className="absolute inset-0 bg-cover bg-center opacity-25"
-              style={{ backgroundImage: `url('${heroImage}')` }}
-              role="img"
-              aria-label="הורה ותינוק ברגע שקט ומיינדפול"
-            />
-          )}
+          <div
+            className="absolute inset-0 bg-cover bg-center opacity-25"
+            style={{ backgroundImage: `url('${heroImage}')` }}
+            role="img"
+            aria-label="הורה ותינוק ברגע שקט ומיינדפול"
+          />
           <div className="absolute inset-0 bg-gradient-to-b from-background/40 to-transparent" />
           <div className="relative z-10 max-w-5xl mx-auto">
             <Badge className="mb-5 bg-warmth-light text-warmth border-0">להורים ותינוקות • חודשים ראשונים</Badge>
@@ -154,16 +97,14 @@ const Landing5 = () => {
         {/* Intro */}
         <section className="py-12 md:py-16 px-4">
           <div className="max-w-5xl mx-auto text-right space-y-6">
-            {introImage && (
-              <div
-                className="h-64 md:h-80 rounded-2xl bg-cover bg-center shadow-soft relative mb-8"
-                style={{ backgroundImage: `url('${introImage}')` }}
-                role="img"
-                aria-label="הורה מתרגל מיינדפולנס עם תינוק"
-              >
-                <div className="absolute inset-0 bg-gradient-to-t from-background/30 to-transparent rounded-2xl" />
-              </div>
-            )}
+            <div
+              className="h-64 md:h-80 rounded-2xl bg-cover bg-center shadow-soft relative mb-8"
+              style={{ backgroundImage: `url('${introImage}')` }}
+              role="img"
+              aria-label="הורה מתרגל מיינדפולנס עם תינוק"
+            >
+              <div className="absolute inset-0 bg-gradient-to-t from-background/30 to-transparent rounded-2xl" />
+            </div>
             <p className="text-lg leading-relaxed">
               להיות הורה לתינוק קטן זו אהבה ענקית שמביאה איתה גם עייפות, עומס ורגעים לא פשוטים.
             </p>
@@ -190,23 +131,19 @@ const Landing5 = () => {
               <h2 className="text-3xl md:text-4xl font-bold text-sage-dark mb-8 text-right">מה מחכה לכם בסדנה</h2>
               
               {/* Activities images showcase */}
-              {activitiesImages.length > 0 && (
-                <div className="grid md:grid-cols-3 gap-4 mb-8">
-                  {activitiesImages.map((imageUrl, index) => (
-                    imageUrl && (
-                      <div
-                        key={index}
-                        className="h-48 rounded-xl bg-cover bg-center shadow-soft relative group overflow-hidden"
-                        style={{ backgroundImage: `url('${imageUrl}')` }}
-                        role="img"
-                        aria-label={`פעילות סדנה ${index + 1}`}
-                      >
-                        <div className="absolute inset-0 bg-sage/10 group-hover:bg-sage/20 transition-all duration-300" />
-                      </div>
-                    )
-                  ))}
-                </div>
-              )}
+              <div className="grid md:grid-cols-3 gap-4 mb-8">
+                {activitiesImages.map((imageUrl, index) => (
+                  <div
+                    key={index}
+                    className="h-48 rounded-xl bg-cover bg-center shadow-soft relative group overflow-hidden"
+                    style={{ backgroundImage: `url('${imageUrl}')` }}
+                    role="img"
+                    aria-label={`פעילות סדנה ${index + 1}`}
+                  >
+                    <div className="absolute inset-0 bg-sage/10 group-hover:bg-sage/20 transition-all duration-300" />
+                  </div>
+                ))}
+              </div>
               
               <div className="grid md:grid-cols-2 gap-6">
                 {[
@@ -250,19 +187,17 @@ const Landing5 = () => {
           <div className="max-w-5xl mx-auto text-right">
             <h2 className="text-3xl md:text-4xl font-bold text-sage-dark mb-6">למי זה מתאים?</h2>
             
-            {environmentImage && (
-              <div
-                className="h-56 md:h-72 rounded-2xl bg-cover bg-center shadow-soft relative mb-8"
-                style={{ backgroundImage: `url('${environmentImage}')` }}
-                role="img"
-                aria-label="חלל הסדנה - סביבה שקטה ורגועה"
-              >
-                <div className="absolute inset-0 bg-gradient-to-t from-background/40 to-transparent rounded-2xl" />
-                <div className="absolute bottom-4 right-4 bg-background/80 backdrop-blur-sm rounded-lg px-3 py-2">
-                  <p className="text-sm font-medium">חלל הסדנה - סביבה שקטה ובטוחה</p>
-                </div>
+            <div
+              className="h-56 md:h-72 rounded-2xl bg-cover bg-center shadow-soft relative mb-8"
+              style={{ backgroundImage: `url('${environmentImage}')` }}
+              role="img"
+              aria-label="חלל הסדנה - סביבה שקטה ורגועה"
+            >
+              <div className="absolute inset-0 bg-gradient-to-t from-background/40 to-transparent rounded-2xl" />
+              <div className="absolute bottom-4 right-4 bg-background/80 backdrop-blur-sm rounded-lg px-3 py-2">
+                <p className="text-sm font-medium">חלל הסדנה - סביבה שקטה ובטוחה</p>
               </div>
-            )}
+            </div>
             
             <div className="space-y-4">
               <Card className="bg-gradient-card backdrop-blur-sm border border-warmth-light/40">

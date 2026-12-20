@@ -61,7 +61,7 @@ const Landing3 = () => {
         <header className="relative py-20 md:py-28 bg-gradient-nature text-right px-4 overflow-hidden">
           <div
             className="absolute inset-0 bg-cover bg-center opacity-30"
-            style={{ backgroundImage: "url('https://mtsykipljmffwqikddle.supabase.co/storage/v1/object/public/generated-images/aa54b909-6c65-4d77-a33b-cd1dcd983010.jpg')" }}
+            style={{ backgroundImage: "url('/images/l3-hero.jpg')" }}
             role="img"
             aria-label="סדנת מיינדפולנס בארגון - תמונת רקע"
           />
@@ -114,7 +114,7 @@ const Landing3 = () => {
                   </p>
                   <div
                     className="mt-6 h-56 md:h-64 rounded-2xl bg-cover bg-center shadow-soft relative"
-                    style={{ backgroundImage: "url('https://mtsykipljmffwqikddle.supabase.co/storage/v1/object/public/generated-images/13a4e58f-110b-4d12-a79e-1bdbb3899ebc.jpg')" }}
+                    style={{ backgroundImage: "url('/images/l3-team-workshop.jpg')" }}
                     role="img"
                     aria-label="סדנת מיינדפולנס צוותית בחברה - המחשה חזותית"
                   >
@@ -133,7 +133,7 @@ const Landing3 = () => {
               <h2 className="text-3xl md:text-4xl font-bold text-sage-dark mb-6">מה קורה בכל סדנה?</h2>
               <div
                 className="mb-6 h-48 md:h-56 rounded-2xl bg-cover bg-center shadow-soft relative"
-                style={{ backgroundImage: "url('https://mtsykipljmffwqikddle.supabase.co/storage/v1/object/public/generated-images/58cc41fb-064e-4b9f-89ba-d5489348aec7.jpg')" }}
+                style={{ backgroundImage: "url('/images/l3-activities.jpg')" }}
                 role="img"
                 aria-label="תמונת המחשה לפעילויות בסדנה"
               >
@@ -166,7 +166,7 @@ const Landing3 = () => {
               </p>
               <div
                 className="mt-6 h-64 md:h-80 rounded-2xl bg-cover bg-center shadow-soft relative"
-                style={{ backgroundImage: "url('https://mtsykipljmffwqikddle.supabase.co/storage/v1/object/public/generated-images/783ccca6-3039-4b7d-a250-0e676d21df27.jpg')" }}
+                style={{ backgroundImage: "url('/images/l3-space.jpg')" }}
                 role="img"
                 aria-label="מרחב פעילות שקט לרווחת העובדים"
               >
@@ -197,7 +197,7 @@ const Landing3 = () => {
         <section className="relative py-14 bg-gradient-to-r from-trust-blue-light/10 to-calm-pink/10" id="contact-enter">
           <div
             className="absolute inset-0 bg-cover bg-center opacity-20"
-            style={{ backgroundImage: "url('https://mtsykipljmffwqikddle.supabase.co/storage/v1/object/public/generated-images/1df83d74-effc-4660-9805-d33df401946a.jpg')" }}
+            style={{ backgroundImage: "url('/images/l3-contact-bg.jpg')" }}
             role="img"
             aria-label="תמונת רקע עדינה לסקשן יצירת קשר"
           />

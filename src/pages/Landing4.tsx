@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo } from "react";
 import Navigation from "@/components/Navigation";
 import { Separator } from "@/components/ui/separator";
 import { Button } from "@/components/ui/button";
@@ -55,74 +55,24 @@ const Landing4 = () => {
     []
   );
 
-  // Image generation via Supabase Edge Function
-  const GEN_ENDPOINT = "https://mtsykipljmffwqikddle.supabase.co/functions/v1/generate-image";
-  const GEN_TOKEN = "tok_d1a0ca9975d14ece9efc438de28a495e1754825605";
-
-  const [heroUrl, setHeroUrl] = useState<string | null>(null);
-  const [activityUrls, setActivityUrls] = useState<string[]>([]);
-
-  const extractImageUrl = (data: any): string | null => {
-    if (!data) return null;
-    const direct = (data.imageURL || data.imageUrl || data.url || data?.image?.url) as string | undefined;
-    if (direct) return direct;
-    if (Array.isArray(data)) {
-      for (const item of data) {
-        const u = (item?.imageURL || item?.url || item?.imageUrl) as string | undefined;
-        if (u) return u;
-      }
-    }
-    if (data.data && Array.isArray(data.data)) {
-      return extractImageUrl(data.data[0]);
-    }
-    if (data.images && Array.isArray(data.images) && data.images[0]) {
-      return (data.images[0].url as string) || null;
-    }
-    return null;
-  };
-
-  const generateImage = async (prompt: string): Promise<string | null> => {
-    const url = `${GEN_ENDPOINT}?token=${GEN_TOKEN}&target=json&tags=&prompt=${encodeURIComponent(prompt)}`;
-    const res = await fetch(url, { method: "GET" });
-    if (!res.ok) throw new Error("Failed to generate image");
-    const json = await res.json();
-    return extractImageUrl(json);
-  };
-
-  useEffect(() => {
-    const run = async () => {
-      try {
-        const heroPrompt = "mindfulness workshop parents and children, warm soft light, gentle togetherness, nature tones, community center in Israel, candid, ultra high quality";
-        const activityPrompts = [
-          "parents and kids breathing together mindfulness calm cozy room, soft pastel, warm light, smiling",
-          "mindful movement playful family yoga, connection and joy, soft colors, wooden floor",
-          "guided imagery calm for parent and child, soothing atmosphere, storytime vibe"
-        ];
-
-        const results = await Promise.all([
-          generateImage(heroPrompt),
-          ...activityPrompts.map((p) => generateImage(p)),
-        ]);
-        const [hero, ...acts] = results;
-        if (hero) setHeroUrl(hero);
-        setActivityUrls(acts.filter(Boolean) as string[]);
-      } catch (err) {
-        console.error("Image generation error", err);
-      }
-    };
-    run();
-  }, []);
+  // Static local images
+  const heroUrl = "/images/l4-hero.jpg";
+  const activityUrls = [
+    "/images/l4-breathing.jpg",
+    "/images/l4-family-yoga.jpg",
+    "/images/l4-guided-imagery.jpg",
+  ];
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-background via-sage-light/20 to-trust-blue-light/20" dir="rtl">
       <Navigation />
 
       <main>
-        {/* Hero similar to Landing-2 with generated background */}
+        {/* Hero similar to Landing-2 with background image */}
         <section className="relative min-h-[75vh] flex items-center justify-center overflow-hidden">
           <div
-            className={`absolute inset-0 ${heroUrl ? "opacity-25 bg-cover bg-center" : "opacity-0"}`}
-            style={heroUrl ? { backgroundImage: `url('${heroUrl}')` } : undefined}
+            className="absolute inset-0 opacity-25 bg-cover bg-center"
+            style={{ backgroundImage: `url('${heroUrl}')` }}
             role="img"
             aria-label="רקע סדנת הורים וילדים"
           />
@@ -191,7 +141,7 @@ const Landing4 = () => {
           </div>
         </section>
 
-        {/* Activities showcase with generated images */}
+        {/* Activities showcase */}
         <section className="py-16 bg-gradient-to-r from-sage-light/10 to-trust-blue-light/10">
           <div className="container mx-auto px-4">
             <div className="max-w-6xl mx-auto">
@@ -201,9 +151,9 @@ const Landing4 = () => {
               </div>
 
               <div className="grid md:grid-cols-3 gap-6">
-                {activityUrls.slice(0, 3).map((url, idx) => (
+                {activityUrls.map((url) => (
                   <div
-                    key={url + idx}
+                    key={url}
                     className="h-48 rounded-2xl bg-cover bg-center shadow-soft relative group overflow-hidden"
                     style={{ backgroundImage: `url('${url}')` }}
                     role="img"

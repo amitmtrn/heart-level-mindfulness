@@ -23,7 +23,7 @@ const Services = () => {
             <Card className="shadow-soft hover:shadow-warm transition-all duration-300 bg-card animate-slide-up border-border overflow-hidden">
               <div className="relative h-48">
                 <img 
-                  src="https://generate.plaiceholder.com?token=pk_live_1753352466072_xhivb30h1he&prompt=calm therapist and client in peaceful consultation room, soft natural lighting, comfortable cozy setting, mindfulness counseling session, no burqa, western clothing"
+                  src="/images/services-1-therapy.jpg"
                   alt="טיפול תודעתי"
                   className="w-full h-full object-cover object-top"
                 />
@@ -39,7 +39,7 @@ const Services = () => {
             <Card className="shadow-soft hover:shadow-warm transition-all duration-300 bg-card animate-slide-up border-border overflow-hidden">
               <div className="relative h-48">
                 <img 
-                  src="https://generate.plaiceholder.com?token=pk_live_1753352466072_xhivb30h1he&prompt=peaceful breathing exercise, person in meditation pose, calming natural environment, stress relief practice"
+                  src="/images/services-2-breathing.jpg"
                   alt="תרגולי נשימה"
                   className="w-full h-full object-cover"
                 />
@@ -55,7 +55,7 @@ const Services = () => {
             <Card className="shadow-soft hover:shadow-warm transition-all duration-300 bg-card animate-slide-up border-border overflow-hidden">
               <div className="relative h-48">
                 <img 
-                  src="https://generate.plaiceholder.com?token=pk_live_1753352466072_xhivb30h1he&prompt=personalized meditation session, individual guidance, peaceful indoor setting, mindfulness practice"
+                  src="/images/services-3-personal-meditation.jpg"
                   alt="מדיטציות מותאמות אישית"
                   className="w-full h-full object-cover"
                 />
@@ -71,7 +71,7 @@ const Services = () => {
             <Card className="shadow-soft hover:shadow-warm transition-all duration-300 bg-card animate-slide-up border-border overflow-hidden">
               <div className="relative h-48">
                 <img 
-                  src="https://generate.plaiceholder.com?token=pk_live_1753352466072_xhivb30h1he&prompt=guided visualization therapy, inner peace, mental clarity, guided imagery session"
+                  src="/images/services-4-visualization.jpg"
                   alt="דמיון מודרך"
                   className="w-full h-full object-cover"
                 />
@@ -87,7 +87,7 @@ const Services = () => {
             <Card className="shadow-soft hover:shadow-warm transition-all duration-300 bg-card animate-slide-up border-border overflow-hidden">
               <div className="relative h-48">
                 <img 
-                  src="https://generate.plaiceholder.com?token=pk_live_1753352466072_xhivb30h1he&prompt=group of people sitting in circle meditation, peaceful team workshop, mindfulness group session, warm atmosphere"
+                  src="/images/services-5-group.jpg"
                   alt="סדנאות מיינדפולנס"
                   className="w-full h-full object-cover"
                 />
@@ -103,7 +103,7 @@ const Services = () => {
             <Card className="shadow-soft hover:shadow-warm transition-all duration-300 bg-card animate-slide-up border-border overflow-hidden">
               <div className="relative h-48">
                 <img 
-                  src="https://generate.plaiceholder.com?token=pk_live_1753352466072_xhivb30h1he&prompt=emotional support during stress, person in therapy session, comfort and care, emotional healing"
+                  src="/images/services-6-support.jpg"
                   alt="ליווי רגשי"
                   className="w-full h-full object-cover"
                 />
@@ -123,7 +123,7 @@ const Services = () => {
       <section className="py-20 px-4 relative">
         <div className="absolute inset-0 opacity-20">
           <img 
-            src="https://generate.plaiceholder.com?token=pk_live_1753352466072_xhivb30h1he&prompt=peaceful forest path with soft natural lighting, zen garden atmosphere, flexibility and adaptation in nature"
+            src="/images/services-7-forest.jpg"
             alt="גמישות מלאה"
             className="w-full h-full object-cover"
           />

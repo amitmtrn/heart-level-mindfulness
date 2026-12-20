@@ -12,7 +12,7 @@ const Home = () => {
       <section className="relative min-h-screen flex items-center justify-center bg-gradient-nature px-4">
         <div className="absolute inset-0 opacity-30">
           <img 
-            src="https://mtsykipljmffwqikddle.supabase.co/storage/v1/object/public/generated-images/7f26c2d7-6bbc-4653-abf1-0a2d1b3f2b49.png" 
+            src="/images/home-hero.jpg" 
             alt="אישה במדיטציה בטבע"
             className="w-full h-full object-cover"
           />

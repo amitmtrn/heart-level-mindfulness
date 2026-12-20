@@ -13,7 +13,7 @@ const MindfulnessLanding = () => {
       <section className="relative min-h-screen flex items-center justify-center bg-gradient-nature px-4">
         <div className="absolute inset-0 opacity-30">
           <img 
-            src="https://mtsykipljmffwqikddle.supabase.co/storage/v1/object/public/generated-images/7f26c2d7-6bbc-4653-abf1-0a2d1b3f2b49.png" 
+            src="/images/home-hero.jpg" 
             alt="אישה במדיטציה בטבע"
             className="w-full h-full object-cover"
           />
@@ -64,7 +64,7 @@ const MindfulnessLanding = () => {
             <Card className="shadow-soft hover:shadow-warm transition-all duration-300 bg-card animate-slide-up border-border overflow-hidden">
               <div className="relative h-48">
                 <img 
-                  src="https://generate.plaiceholder.com?token=pk_live_1753343606834_pz9gtvs8ekk&prompt=calm therapist and client in peaceful consultation room, soft natural lighting, comfortable cozy setting, mindfulness counseling session" 
+                  src="/images/services-1-therapy.jpg" 
                   alt="טיפול אישי"
                   className="w-full h-full object-cover"
                 />
@@ -80,7 +80,7 @@ const MindfulnessLanding = () => {
             <Card className="shadow-soft hover:shadow-warm transition-all duration-300 bg-card animate-slide-up border-border overflow-hidden">
               <div className="relative h-48">
                 <img 
-                  src="https://generate.plaiceholder.com?token=pk_live_1753343606834_pz9gtvs8ekk&prompt=peaceful breathing exercise, person in meditation pose, calming natural environment, stress relief practice" 
+                  src="/images/services-2-breathing.jpg" 
                   alt="תרגולי נשימה"
                   className="w-full h-full object-cover"
                 />
@@ -96,7 +96,7 @@ const MindfulnessLanding = () => {
             <Card className="shadow-soft hover:shadow-warm transition-all duration-300 bg-card animate-slide-up border-border overflow-hidden">
               <div className="relative h-48">
                 <img 
-                  src="https://generate.plaiceholder.com?token=pk_live_1753343606834_pz9gtvs8ekk&prompt=personalized meditation session, individual guidance, peaceful indoor setting, mindfulness practice" 
+                  src="/images/services-3-personal-meditation.jpg" 
                   alt="מדיטציות מותאמות אישית"
                   className="w-full h-full object-cover"
                 />
@@ -112,7 +112,7 @@ const MindfulnessLanding = () => {
             <Card className="shadow-soft hover:shadow-warm transition-all duration-300 bg-card animate-slide-up border-border overflow-hidden">
               <div className="relative h-48">
                 <img 
-                  src="https://generate.plaiceholder.com?token=pk_live_1753343606834_pz9gtvs8ekk&prompt=guided visualization therapy, inner peace, mental clarity, guided imagery session" 
+                  src="/images/services-4-visualization.jpg" 
                   alt="דמיון מודרך"
                   className="w-full h-full object-cover"
                 />
@@ -128,7 +128,7 @@ const MindfulnessLanding = () => {
             <Card className="shadow-soft hover:shadow-warm transition-all duration-300 bg-card animate-slide-up border-border overflow-hidden">
               <div className="relative h-48">
                 <img 
-                  src="https://generate.plaiceholder.com?token=pk_live_1753343606834_pz9gtvs8ekk&prompt=group of people sitting in circle meditation, peaceful team workshop, mindfulness group session, warm atmosphere" 
+                  src="/images/services-5-group.jpg" 
                   alt="סדנאות מיינדפולנס"
                   className="w-full h-full object-cover"
                 />
@@ -144,7 +144,7 @@ const MindfulnessLanding = () => {
             <Card className="shadow-soft hover:shadow-warm transition-all duration-300 bg-card animate-slide-up border-border overflow-hidden">
               <div className="relative h-48">
                 <img 
-                  src="https://generate.plaiceholder.com?token=pk_live_1753343606834_pz9gtvs8ekk&prompt=emotional support during stress, person in therapy session, comfort and care, emotional healing" 
+                  src="/images/services-6-support.jpg" 
                   alt="ליווי רגשי"
                   className="w-full h-full object-cover"
                 />
@@ -171,7 +171,7 @@ const MindfulnessLanding = () => {
       <section className="py-20 px-4 relative">
         <div className="absolute inset-0 opacity-20">
           <img 
-            src="https://generate.plaiceholder.com?token=pk_live_1753343606834_pz9gtvs8ekk&prompt=peaceful forest path with soft natural lighting, zen garden atmosphere, flexibility and adaptation in nature" 
+            src="/images/services-7-forest.jpg" 
             alt="גמישות מלאה"
             className="w-full h-full object-cover"
           />
