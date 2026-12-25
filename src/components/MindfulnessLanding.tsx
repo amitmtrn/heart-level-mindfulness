@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { MessageCircle, Users, Heart, TreePine, Sparkles, MapPin } from "lucide-react";
+import { MessageCircle, Users, Heart, Sparkles, MapPin } from "lucide-react";
 
 const MindfulnessLanding = () => {
   const scrollToContact = () => {
@@ -236,9 +236,6 @@ const MindfulnessLanding = () => {
       {/* Footer */}
       <footer className="py-12 px-4 bg-primary">
         <div className="max-w-4xl mx-auto text-center">
-          <div className="flex justify-center mb-4">
-            <TreePine className="h-8 w-8 text-primary-foreground" />
-          </div>
           <p className="text-primary-foreground text-lg">
             מיינדפולנס בגובה הלב - מרחב לנשימה, הקשבה ושינוי
           </p>
