@@ -1,7 +1,9 @@
 import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
 import { MessageCircle } from "lucide-react";
 import { Link } from "react-router-dom";
 import Navigation from "@/components/Navigation";
+import { articles } from "@/data/articles";
 
 const Home = () => {
   return (
@@ -78,6 +80,40 @@ const Home = () => {
               לכל השירותים
             </Button>
           </Link>
+        </div>
+      </section>
+
+      {/* Heartfelt writing preview */}
+      <section className="py-20 px-4">
+        <div className="max-w-4xl mx-auto">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl font-bold text-primary mb-4">כתיבה מהלב</h2>
+            <p className="text-lg text-muted-foreground">
+              מחשבות, סיפורים וכלים קטנים מהקליניקה ומהחיים
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+            {articles.slice(0, 3).map((article) => (
+              <Link key={article.slug} to={`/blog/${article.slug}`} className="block group h-full">
+                <Card className="h-full shadow-soft hover:shadow-warm transition-all duration-300 bg-card border-border">
+                  <CardContent className="p-6">
+                    <p className="text-sm text-sage-dark font-medium mb-3">{article.category}</p>
+                    <h3 className="text-xl font-bold text-primary mb-3 leading-snug group-hover:text-sage-dark transition-colors">
+                      {article.title}
+                    </h3>
+                    <p className="text-muted-foreground leading-relaxed">{article.excerpt}</p>
+                  </CardContent>
+                </Card>
+              </Link>
+            ))}
+          </div>
+          <div className="text-center">
+            <Link to="/blog">
+              <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-4 text-lg">
+                לכל הפוסטים
+              </Button>
+            </Link>
+          </div>
         </div>
       </section>
 

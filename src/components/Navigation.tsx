@@ -12,10 +12,16 @@ const Navigation = () => {
     { name: "אודותיי", path: "/about" },
     { name: "השירותים שלי", path: "/services" },
     { name: "הורים וילדים", path: "/landing-4" },
+    { name: "כתיבה מהלב", path: "/blog" },
     { name: "צור קשר", path: "/contact" },
   ];
 
-  const isActive = (path: string) => location.pathname === path;
+  const isActive = (path: string) => {
+    if (path === "/blog") {
+      return location.pathname === "/blog" || location.pathname.startsWith("/blog/");
+    }
+    return location.pathname === path;
+  };
 
   return (
     <nav className="bg-background/95 backdrop-blur-sm border-b border-border sticky top-0 z-50">
