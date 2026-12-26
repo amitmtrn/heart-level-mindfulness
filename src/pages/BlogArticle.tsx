@@ -15,9 +15,9 @@ const BlogArticle = () => {
 
   if (!article) {
     return (
-      <div className="min-h-screen bg-background text-right" dir="rtl">
+      <div className="min-h-screen bg-background text-right flex flex-col" dir="rtl">
         <Navigation />
-        <section className="py-20 px-4">
+        <section className="flex-1 py-20 px-4">
           <div className="max-w-2xl mx-auto text-center">
             <h1 className="text-3xl font-bold text-primary mb-4">הפוסט הזה לא נמצא</h1>
             <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
@@ -50,7 +50,7 @@ const BlogArticle = () => {
         <div className="max-w-3xl mx-auto">
           <Link
             to="/blog"
-            className="inline-block text-sm text-muted-foreground hover:text-primary transition-colors mb-8"
+            className="inline-block text-sm text-primary font-medium hover:text-sage-dark transition-colors mb-8"
           >
             חזרה לכתיבה מהלב
           </Link>
